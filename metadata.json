@@ -1,0 +1,6 @@
+{
+  "name": "Caliber Archive",
+  "description": "Independent horological reference index, watch catalogue, brand heritage chronicle, and side-by-side movement comparison bench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

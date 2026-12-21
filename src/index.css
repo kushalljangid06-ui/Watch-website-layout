@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  /* Velvet Salon & Brass Palette */
+  --color-salon-primary: #E6C27A;
+  --color-salon-on-primary: #261802;
+  --color-salon-primary-container: #C9A255;
+  --color-salon-on-primary-container: #1F1300;
+  --color-salon-secondary: #E07A5F;
+  --color-salon-on-secondary: #1F0B06;
+  --color-salon-secondary-container: #471E16;
+  --color-salon-on-secondary-container: #F5B8A8;
+  --color-salon-tertiary: #95E1ED;
+  --color-salon-on-tertiary: #00363D;
+  --color-salon-tertiary-container: #004C55;
+  --color-salon-on-tertiary-container: #CFF8FF;
+  --color-salon-error: #FFB4AB;
+  --color-salon-on-error: #690005;
+  --color-salon-background: #1A0B10;
+  --color-salon-on-background: #FAF3E8;
+  --color-salon-surface: #1A0B10;
+  --color-salon-surface-dim: #12060A;
+  --color-salon-surface-bright: #2D141D;
+  --color-salon-surface-container-lowest: #2D141D;
+  --color-salon-surface-container-low: #241017;
+  --color-salon-surface-container: #381A24;
+  --color-salon-surface-container-high: #45212D;
+  --color-salon-surface-container-highest: #542937;
+  --color-salon-on-surface: #FAF3E8;
+  --color-salon-surface-variant: #3D1D28;
+  --color-salon-on-surface-variant: #D4B8BF;
+  --color-salon-outline: #8A5666;
+  --color-salon-outline-variant: #4A2331;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Outfit", system-ui, sans-serif;
+  --font-body: "Outfit", system-ui, sans-serif;
+  --font-label: "Outfit", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Radius */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  /* Motion */
+  --ease-state: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    background-color: #1A0B10;
+    color: #FAF3E8;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom checkbox styling to match Velvet Salon & Brass without CDN forms plugin */
+input[type="checkbox"].salon-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  border: 1px solid #8A5666;
+  background-color: #2D141D;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  flex-shrink: 0;
+  transition: background-color 140ms ease-out, border-color 140ms ease-out;
+}
+
+input[type="checkbox"].salon-checkbox::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  transform: scale(0);
+  transition: transform 120ms ease-out;
+  box-shadow: inset 1em 1em #261802;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+input[type="checkbox"].salon-checkbox:checked {
+  background-color: #E6C27A;
+  border-color: #E6C27A;
+}
+
+input[type="checkbox"].salon-checkbox:checked::before {
+  transform: scale(1);
+}
+
+input[type="checkbox"].salon-checkbox:focus-visible {
+  outline: 2px solid #E6C27A;
+  outline-offset: 2px;
+}
+
+/* Custom dark select caret */
+select.salon-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23E6C27A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px;
+}
+
+/* Subtle search cancel button color */
+input[type="search"]::-webkit-search-cancel-button {
+  filter: invert(0.85) sepia(0.25) hue-rotate(340deg);
+  cursor: pointer;
+}

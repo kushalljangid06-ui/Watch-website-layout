@@ -1,0 +1,692 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caliber Archive — Compare Movements</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eeb29dc66375a29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#E6C27A',
+        'light-on-primary': '#261802',
+        'light-primary-container': '#C9A255',
+        'light-on-primary-container': '#1F1300',
+        'light-secondary': '#E07A5F',
+        'light-on-secondary': '#1F0B06',
+        'light-secondary-container': '#471E16',
+        'light-on-secondary-container': '#F5B8A8',
+        'light-tertiary': '#95E1ED',
+        'light-on-tertiary': '#00363D',
+        'light-tertiary-container': '#004C55',
+        'light-on-tertiary-container': '#CFF8FF',
+        'light-error': '#FFB4AB',
+        'light-on-error': '#690005',
+        'light-error-container': '#93000A',
+        'light-on-error-container': '#FFDAD6',
+        'light-background': '#1A0B10',
+        'light-on-background': '#FAF3E8',
+        'light-surface': '#1A0B10',
+        'light-surface-dim': '#12060A',
+        'light-surface-bright': '#2D141D',
+        'light-surface-container-lowest': '#2D141D',
+        'light-surface-container-low': '#241017',
+        'light-surface-container': '#381A24',
+        'light-surface-container-high': '#45212D',
+        'light-surface-container-highest': '#542937',
+        'light-on-surface': '#FAF3E8',
+        'light-surface-variant': '#3D1D28',
+        'light-on-surface-variant': '#D4B8BF',
+        'light-outline': '#8A5666',
+        'light-outline-variant': '#4A2331',
+        'light-inverse-surface': '#FAF3E8',
+        'light-inverse-on-surface': '#1A0B10',
+        'light-inverse-primary': '#6F3312',
+        'dark-primary': '#E6C27A',
+        'dark-on-primary': '#261802',
+        'dark-primary-container': '#C9A255',
+        'dark-on-primary-container': '#1F1300',
+        'dark-secondary': '#E07A5F',
+        'dark-on-secondary': '#1F0B06',
+        'dark-secondary-container': '#471E16',
+        'dark-on-secondary-container': '#F5B8A8',
+        'dark-tertiary': '#95E1ED',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#004C55',
+        'dark-on-tertiary-container': '#CFF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A0B10',
+        'dark-on-background': '#FAF3E8',
+        'dark-surface': '#1A0B10',
+        'dark-surface-dim': '#12060A',
+        'dark-surface-bright': '#2D141D',
+        'dark-surface-container-lowest': '#2D141D',
+        'dark-surface-container-low': '#241017',
+        'dark-surface-container': '#381A24',
+        'dark-surface-container-high': '#45212D',
+        'dark-surface-container-highest': '#542937',
+        'dark-on-surface': '#FAF3E8',
+        'dark-surface-variant': '#3D1D28',
+        'dark-on-surface-variant': '#D4B8BF',
+        'dark-outline': '#8A5666',
+        'dark-outline-variant': '#4A2331',
+        'dark-inverse-surface': '#FAF3E8',
+        'dark-inverse-on-surface': '#1A0B10',
+        'dark-inverse-primary': '#6F3312',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&amp;family=Outfit:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Archival Masthead (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-gutter-md">
+          <a href="../watch-catalogue/WatchCatalogue.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary text-light-on-primary border border-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">watch</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Caliber Archive</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tracking-wide" data-design-text-token="mono-md">Horological Reference Index</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../watch-catalogue/WatchCatalogue.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Catalogue</a>
+          <a href="../brand-heritage/BrandHeritage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Brand Heritage</a>
+          <a href="#top" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Compare Movements</a>
+          <a href="../watch-catalogue/WatchCatalogue.html#dossiers-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Editorial Dossiers</a>
+          <a href="../watch-catalogue/WatchCatalogue.html#catalogue-section" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Watchbox</span>
+            <span class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums border border-light-outline-variant" data-design-text-token="mono-md">0</span>
+          </a>
+        </nav>
+
+        <!-- Searchbar -->
+        <div class="w-full sm:w-80">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="compare-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-sm focus-within:border-light-primary transition-colors duration-state-change">
+            <input id="search-input-01" type="search" aria-label="Search references, makers, or calibers" placeholder="Search Ref. 6263, Calatrava, Valjoux..." class="w-full bg-transparent border-0 py-gutter-sm pl-gutter-md pr-10 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="absolute right-2 inline-flex items-center justify-center w-7 h-7 rounded-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Comparison Header & Preset Pairings -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Technical Comparison Bench · Side-by-Side Index</span>
+              <h1 class="font-headline text-headline-lg-mobile xl:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Compare Movements &amp; Calibers
+              </h1>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Evaluate escapement architecture, beat rates, power reserves, and case proportions across any three catalogued references.
+              </p>
+            </div>
+
+            <!-- Highlight Differences Toggle -->
+            <label class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer self-start lg:self-auto">
+              <input id="diff-only-toggle" type="checkbox" class="rounded-xs border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Highlight Differences Only</span>
+            </label>
+          </div>
+
+          <!-- Curated Preset Comparisons -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase mr-gutter-xs" data-design-text-token="label-md">Curated Pairings:</span>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-preset="pp-1518,rolex-6263,lange-1815" class="preset-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Column-Wheel Chronographs</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-preset="ug-polerouter,ap-5402,journe-bleu" class="preset-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Micro-Rotor vs Full-Rotor</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-preset="ug-polerouter,omega-constellation,journe-bleu" class="preset-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Observatory Chronometers</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Slot Selector Cards & Comparison Matrix -->
+      <section class="max-w-[1400px] mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+        <!-- 3-Column Caliber Selector Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch" id="selector-cards">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Technical Comparison Table -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th scope="col" class="w-1/4 px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Specification</th>
+                  <th scope="col" id="th-slot-0" class="w-1/4 px-gutter-lg py-gutter-md font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Slot A</th>
+                  <th scope="col" id="th-slot-1" class="w-1/4 px-gutter-lg py-gutter-md font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Slot B</th>
+                  <th scope="col" id="th-slot-2" class="w-1/4 px-gutter-lg py-gutter-md font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Slot C</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-tbody" class="divide-y divide-light-outline-variant">
+                <!-- Rows rendered by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Caliber Architecture Notes Strip -->
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Archival Caliber Notes</h2>
+          <div id="notes-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Archival Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Caliber Archive</span>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Independent horological reference index · Geneva &amp; Zurich archival records.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg font-mono text-mono-md text-light-on-surface-variant tabular-nums">
+          <span data-design-text-token="mono-md">Edition 2026.4</span>
+          <span data-design-text-token="mono-md">9 Catalogued References</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="e0c79c8ae67c3df5===../../images/watch_patek_1518.jpg|||9efd43b2dbc52067===../../images/watch_vc_6087.jpg|||8c8308448e89b086===../../images/watch_ug_polerouter.jpg|||c4ff948527acd6d7===../../images/watch_omega_constellation.jpg|||946d383bc6d31429===../../images/watch_rolex_6263.jpg|||e1deb9e8f9b57ca8===../../images/watch_ap_5402.jpg|||ac0cd6a00a6e8fb9===../../images/watch_breguet_souscription.jpg|||07fb0f7483d66bcf===../../images/watch_lange_1815.jpg|||f6a255e225a77709===../../images/watch_journe_bleu.jpg">
+    const CALIBERS = [
+      {
+        id: "pp-1518",
+        maker: "Patek Philippe",
+        model: "Perpetual Calendar Chronograph",
+        ref: "Ref. 1518",
+        year: 1948,
+        caliber: "Cal. 13-130 Q",
+        winding: "Manual Winding",
+        escapement: "Swiss Lever",
+        hairspring: "Breguet Overcoil",
+        balance: "Bimetallic Guillaume",
+        jewels: "23 Jewels",
+        vph: 18000,
+        hz: "2.5 Hz",
+        powerReserve: 48,
+        finish: "Geneva Stripes & Anglage",
+        diameter: 35.0,
+        lugToLug: 42.5,
+        thickness: 12.8,
+        caseMaterial: "18k Rose Gold",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDnwvHq_mLPMGK5yJs9amsvHscJzTrCD6uQgJ6B4xeOr4VcHqpzCuREBmWbe7ecy5c5h-jwYFugBZEpcelF2bNmBgLIaD1PjwXsCAfwQZUElj0aSegMw8TZRh96NuZSKiOZ-BKgeHYjLd9Ow6rSzck8vDE_KdQNlPHqu5qOsBZgHm8ndVsYXSFI-9V23UMSkebxDyHB0CAdhqXqdARPYxBzJp6TJyti_crITOns9-8J41jhMOcodKsUdYU",
+        notes: "Valjoux-based ebauche heavily reworked in-house with a perpetual calendar module, column wheel, and horizontal clutch."
+      },
+      {
+        id: "vc-6087",
+        maker: "Vacheron Constantin",
+        model: "Cornes de Vache Chronograph",
+        ref: "Ref. 6087",
+        year: 1955,
+        caliber: "Cal. 492",
+        winding: "Manual Winding",
+        escapement: "Swiss Lever",
+        hairspring: "Breguet Overcoil",
+        balance: "Monometallic Screw",
+        jewels: "19 Jewels",
+        vph: 18000,
+        hz: "2.5 Hz",
+        powerReserve: 45,
+        finish: "Côtes de Genève",
+        diameter: 35.0,
+        lugToLug: 43.0,
+        thickness: 11.4,
+        caseMaterial: "18k Yellow Gold",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDTAurgEU0jK37Iej3Qb_CWgFLtlpupqlPZC4eRTsmIEBgeZTxxbOX6Y5LXQdKdvoj3i_qkKcmQO1GV6yyoQhbQqw-Y__RqfAF0FotdMdsc02YrcsFkHW0r1VoU8a5aM1_aGLZ674HeQz6sxOjngyIeGtInGmk_0GiV9sudteJ6SjuDfcHBjeA4qWbUA6QVEHDG7fq-fP6tqmAF06JkJ_ThywMd1TgT2HMLYSDS-OleEGDk03lT7w",
+        notes: "Valjoux 23-derived column-wheel caliber shielded by a soft-iron antimagnetic inner cap."
+      },
+      {
+        id: "ug-polerouter",
+        maker: "Universal Genève",
+        model: "Polerouter Sector Dial",
+        ref: "Ref. 204610",
+        year: 1958,
+        caliber: "Cal. 215-2",
+        winding: "Micro-Rotor",
+        escapement: "Swiss Lever",
+        hairspring: "Flat Nivarox",
+        balance: "Glucydur Balance",
+        jewels: "28 Jewels",
+        vph: 18000,
+        hz: "2.5 Hz",
+        powerReserve: 57,
+        finish: "Circular Graining",
+        diameter: 35.5,
+        lugToLug: 43.2,
+        thickness: 9.8,
+        caseMaterial: "Stainless Steel",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBhwfWsnBD3wZTSDXEP3bGW85uH9k38ZMI-_VG0igZsuNCMtVWu0qBGgV6wPHSM4g6JCkZ7pTWh9VW49zZIuf8sKgrffM5BM1O1yY6Soa5JbFzmcjzhN5I7CjYCEgkieeS1metFG8gpxHHH0f4_5qR7t022L8HZOTkUTtA5tKKMcCOsMnO6yYAMT9IvLipPspsfxQ28dTrqyi43UfAiWAXSliy53SPn1o53F2a6sU7j515o6aZ6ERykMT_hnQ",
+        notes: "Patented planetary micro-rotor recessed flush into the mainplate, allowing a slender 4.1 mm movement height."
+      },
+      {
+        id: "omega-constellation",
+        maker: "Omega",
+        model: "Constellation Pie-Pan",
+        ref: "Ref. 168.005",
+        year: 1964,
+        caliber: "Cal. 561",
+        winding: "Automatic",
+        escapement: "Swiss Lever",
+        hairspring: "Flat Nivarox",
+        balance: "Swan-Neck Regulator",
+        jewels: "24 Jewels",
+        vph: 19800,
+        hz: "2.75 Hz",
+        powerReserve: 50,
+        finish: "Copper-Gilt Plated",
+        diameter: 34.5,
+        lugToLug: 42.0,
+        thickness: 10.6,
+        caseMaterial: "18k Yellow Gold",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBWVsHd23ZxNMlYWGM4Ei3N-lxrDtrx_r5-prRYXixlhWX4eoS-RyjnhEOE5T1Kl_u1PDK6JwvdXJfI2Xm7M5x-Z0aDDdhYUUpvwLmIrMOkQUPKMCoxJ9u_4QMsoiUAVZ3bDpZDR9wvA9qq7JUEMoOOelgpG7TnRdqOfo46bEoARlDb41KYHDhOwiSy-U0ZzdET3TyQFm7yRmXRdwKMjKMznMf4qmR6mWEbd8fj4Xas37zrulyHMgfDI-_K9CK9eCEG0to",
+        notes: "COSC-certified observatory chronometer with rose-copper galvanic bridge finish and swan-neck micrometric regulator."
+      },
+      {
+        id: "rolex-6263",
+        maker: "Rolex",
+        model: "Cosmograph Daytona",
+        ref: "Ref. 6263",
+        year: 1971,
+        caliber: "Cal. 727",
+        winding: "Manual Winding",
+        escapement: "Swiss Lever",
+        hairspring: "Breguet Overcoil",
+        balance: "Microstella Free-Sprung",
+        jewels: "17 Jewels",
+        vph: 21600,
+        hz: "3.0 Hz",
+        powerReserve: 48,
+        finish: "Industrial Brushed",
+        diameter: 37.0,
+        lugToLug: 44.5,
+        thickness: 13.4,
+        caseMaterial: "Stainless Steel",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrB6sJaS29Kf0gEVTfva2ApG7yovpR5-m9U35Oa4N1bavzlhSgRp1ldH-JGL8VPklXG8nanWywPBjlT3pUUgoKFMaxDj47v-63NCkDBm7KbQA1d64PPRQfb1NCsJR4B3Z8PivfOISPcim7WEKITJhh9C7z6MBA5DOx5b9b6Ll4hMAy5zmt5kRx5-kxzWYYzTD2HZmOmZ93Z76WgXzhR2A9zubyrV-KspPggxSIgo6v4XNU_aDaAh2t7AKac",
+        notes: "Upgraded Valjoux 72 architecture tuned to 21,600 vph with a free-sprung Microstella balance and Kif shock protection."
+      },
+      {
+        id: "ap-5402",
+        maker: "Audemars Piguet",
+        model: "Royal Oak 'A-Series'",
+        ref: "Ref. 5402ST",
+        year: 1972,
+        caliber: "Cal. 2121",
+        winding: "Automatic",
+        escapement: "Swiss Lever",
+        hairspring: "Flat Nivarox",
+        balance: "Gyromax Free-Sprung",
+        jewels: "36 Jewels",
+        vph: 19800,
+        hz: "2.75 Hz",
+        powerReserve: 40,
+        finish: "21k Gold Rotor Rim",
+        diameter: 39.0,
+        lugToLug: 48.0,
+        thickness: 7.2,
+        caseMaterial: "Stainless Steel",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDMr2i6ndsTnC5Rj6ppuBt-w-HPzkWdSsYIn-GNfJbAjaWjrOj4Zv-510_nX_mNTBsJQRaJUfMPZzzMgoGHPLuuo-gwSjFWTopoflP6dwLGRUosw0phRyePOGnYuh2ZFD7SZkv7c8qHHnhQcHJGyIHfPsFZXR6DaCS5UK1ENYvUhCRML4EQNKfkDpsNZSJIyjis9zCuk9XTljtdiyAbSxLROutduNrJ6IeNUgBx8_1TlRzJeMNKsQ",
+        notes: "Ultra-thin 3.05 mm full-rotor caliber using a beryllium-bronze rail ring to guide the 21k gold oscillating weight."
+      },
+      {
+        id: "breguet-souscription",
+        maker: "Breguet",
+        model: "Tradition & Souscription",
+        ref: "Ref. 1998",
+        year: 1952,
+        caliber: "Cal. 505",
+        winding: "Manual Winding",
+        escapement: "Inverted Lever",
+        hairspring: "Breguet Overcoil",
+        balance: "Pare-Chute Shock",
+        jewels: "21 Jewels",
+        vph: 18000,
+        hz: "2.5 Hz",
+        powerReserve: 50,
+        finish: "Frosted Gilt Brass",
+        diameter: 38.0,
+        lugToLug: 45.2,
+        thickness: 9.4,
+        caseMaterial: "18k Rose Gold",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBBO8fpTYTPylfVVwwOHjGiyJPGIkOpegZxjS0HqqtOhX2iV6LH2OMsuL5cxJyu_dqiKKZhjtRYUsSXvMjbKM2lSyx6VIK6RwunK29GfKL_0WFRfDHCFIG2JpA9aKPUqm0GzOQUETqvk7v7XdVezRO27m25FJtnimumktTPPXrHEbKHl_BD3nigY3BMA4D9pTK5h0rJbqTpowdMHSBi1hdeftW5BkuCsKvFxPNj4s84tbp47VsE5I1Q3xiQT3hZc8QaxMqB",
+        notes: "Single-hand gear train driven by a central barrel, echoing Abraham-Louis Breguet's 1797 Souscription pocket calibers."
+      },
+      {
+        id: "lange-1815",
+        maker: "A. Lange & Söhne",
+        model: "1815 Chronograph",
+        ref: "Ref. 414.026",
+        year: 2019,
+        caliber: "Cal. L951.5",
+        winding: "Manual Winding",
+        escapement: "Swiss Lever",
+        hairspring: "In-House Free-Sprung",
+        balance: "Eccentric Poising",
+        jewels: "34 Jewels",
+        vph: 18000,
+        hz: "2.5 Hz",
+        powerReserve: 60,
+        finish: "Untreated German Silver",
+        diameter: 39.5,
+        lugToLug: 46.8,
+        thickness: 11.0,
+        caseMaterial: "950 Platinum",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCUeswK5Kqd4ks_F3xeYJkDaL___vjSecACwu2QtkRbiAbtfBdYymIS2c6SMdOSAArTc0zhQ47qwfnzICc79BAQV1_NLGfn2sThxkKuwRt1oWkwUrW7nr1KSOnkzzYNj7peHsS6C3SgEkWfiHPbnSZOPYNIinxPdbgS9EKW9_nEm2ZJvZgA5aFhpJqPFbulsN4dJAZPrIAQO8QvRPL7Rgqic_Lye9Y2ND8WA7jF3zl5ZQ4iOnxyWWvD30w",
+        notes: "Flyback column-wheel chronograph with jumping minute counter and hand-engraved German silver balance cock."
+      },
+      {
+        id: "journe-bleu",
+        maker: "F.P. Journe",
+        model: "Chronomètre Bleu",
+        ref: "Ref. CB-TA",
+        year: 2022,
+        caliber: "Cal. 1304",
+        winding: "Micro-Rotor",
+        escapement: "Swiss Lever",
+        hairspring: "Flat Anachron",
+        balance: "4-Arm Inertia",
+        jewels: "22 Jewels",
+        vph: 21600,
+        hz: "3.0 Hz",
+        powerReserve: 56,
+        finish: "18k Rose Gold Bridges",
+        diameter: 39.0,
+        lugToLug: 46.0,
+        thickness: 8.6,
+        caseMaterial: "Tantalum",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDrhWY7r7UptItNFU0s-wxHPSXXPfj3O3zidatzK_DGUBZVQMma-vh64Cz65FHNc86uQMYeaaP0U-jJGvfbzZeNRnCBni-PbMjdNBpVmp55RTthSLZHtARtHNUG4P6dIOsv4f3ajNA7EDagTEcog4bHLWINP8AXCtYK6Bdya8klZEKO-qowmpeU_TRpEuxfVFpVQnDN-E9YNaz3QTVRJHR48SYBPHazNuzSBNCnMzwtoZm-xv3ey1iRMWUG",
+        notes: "Twin-barrel parallel torque architecture crafted in solid 18k rose gold bridges, delivering isochronous amplitude."
+      }
+    ];
+
+    let selectedIds = ["pp-1518", "rolex-6263", "lange-1815"];
+    let diffOnly = false;
+
+    const SPEC_ROWS = [
+      { section: "Architecture & Winding", label: "Caliber Designation", key: "caliber", mono: true },
+      { label: "Winding System", key: "winding" },
+      { label: "Escapement", key: "escapement" },
+      { label: "Hairspring Geometry", key: "hairspring" },
+      { label: "Balance Architecture", key: "balance" },
+      { label: "Jewel Count", key: "jewels", mono: true },
+      { label: "Bridge Finish", key: "finish" },
+      { section: "Chronometry & Power", label: "Beat Rate", key: "vph", format: (w) => `${w.vph.toLocaleString("en-US")} vph (${w.hz})`, barMax: 28800, mono: true },
+      { label: "Power Reserve", key: "powerReserve", format: (w) => `${w.powerReserve} hours`, barMax: 72, mono: true },
+      { section: "Case & Proportions", label: "Case Diameter", key: "diameter", format: (w) => `${w.diameter.toFixed(1)} mm`, mono: true },
+      { label: "Lug-to-Lug Span", key: "lugToLug", format: (w) => `${w.lugToLug.toFixed(1)} mm`, mono: true },
+      { label: "Total Thickness", key: "thickness", format: (w) => `${w.thickness.toFixed(1)} mm`, mono: true },
+      { label: "Case Material", key: "caseMaterial" }
+    ];
+
+    function renderSelectors() {
+      const container = document.getElementById("selector-cards");
+      const slotLabels = ["Slot A", "Slot B", "Slot C"];
+
+      container.innerHTML = selectedIds.map((id, idx) => {
+        const w = CALIBERS.find((c) => c.id === id);
+        const optionsHtml = CALIBERS.map((c) => `
+          <option value="${c.id}" ${c.id === id ? "selected" : ""}>${c.maker} — ${c.caliber} (${c.ref})</option>
+        `).join("");
+
+        return `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+            <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">${slotLabels[idx]}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">${w.year}</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md">
+              <select
+                aria-label="Select movement for ${slotLabels[idx]}"
+                data-slot-index="${idx}"
+                class="slot-select w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs pl-gutter-md pr-8 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"
+              >
+                ${optionsHtml}
+              </select>
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-20 h-16 shrink-0 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+                  <img src="${w.image}" alt="${w.maker} ${w.model}" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0 flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">${w.maker}</span>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface truncate" data-design-text-token="headline-sm">${w.caliber}</h2>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant truncate" data-design-text-token="mono-md">${w.ref} · ${w.model}</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".slot-select").forEach((sel) => {
+        sel.addEventListener("change", (e) => {
+          const idx = Number(e.target.dataset.slotIndex);
+          selectedIds[idx] = e.target.value;
+          renderAll();
+        });
+      });
+    }
+
+    function renderTable() {
+      const watches = selectedIds.map((id) => CALIBERS.find((c) => c.id === id));
+      watches.forEach((w, idx) => {
+        document.getElementById(`th-slot-${idx}`).textContent = `${w.caliber} (${w.ref})`;
+      });
+
+      const tbody = document.getElementById("comparison-tbody");
+      let html = "";
+
+      SPEC_ROWS.forEach((row) => {
+        if (row.section) {
+          html += `
+            <tr class="bg-light-surface-container-low/60">
+              <td colspan="4" class="px-gutter-lg py-gutter-sm font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">
+                ${row.section}
+              </td>
+            </tr>
+          `;
+        }
+
+        const values = watches.map((w) => (row.format ? row.format(w) : String(w[row.key])));
+        const allSame = values.every((v) => v === values[0]);
+        const rowDimClass = diffOnly && allSame ? "opacity-35" : "";
+        const highlightBg = diffOnly && !allSame ? "bg-light-surface-variant/30" : "";
+
+        html += `
+          <tr class="${rowDimClass} ${highlightBg} transition-opacity duration-state-change">
+            <th scope="row" class="px-gutter-lg py-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+              ${row.label}
+            </th>
+            ${watches.map((w, i) => {
+              const val = values[i];
+              let barHtml = "";
+              if (row.barMax) {
+                const pct = Math.min(100, Math.round((w[row.key] / row.barMax) * 100));
+                barHtml = `
+                  <div class="mt-gutter-xs w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full bg-light-primary rounded-full" style="width: ${pct}%"></div>
+                  </div>
+                `;
+              }
+              return `
+                <td class="px-gutter-lg py-gutter-md ${row.mono ? "font-mono text-mono-md tabular-nums" : "font-body text-body-md"} text-light-on-surface" data-design-text-token="${row.mono ? "mono-md" : "body-md"}">
+                  <div>${val}</div>
+                  ${barHtml}
+                </td>
+              `;
+            }).join("")}
+          </tr>
+        `;
+      });
+
+      tbody.innerHTML = html;
+    }
+
+    function renderNotes() {
+      const watches = selectedIds.map((id) => CALIBERS.find((c) => c.id === id));
+      const notesGrid = document.getElementById("notes-grid");
+      notesGrid.innerHTML = watches.map((w) => `
+        <article class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">${w.caliber}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">${w.ref}</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">${w.maker} ${w.model}</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty mt-gutter-xs" data-design-text-token="body-md">${w.notes}</p>
+          </div>
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">${w.winding}</span>
+            <a href="../watch-catalogue/WatchCatalogue.html" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">View in Catalogue</a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderAll() {
+      renderSelectors();
+      renderTable();
+      renderNotes();
+    }
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedIds = btn.dataset.preset.split(",");
+        document.querySelectorAll(".preset-btn").forEach((b) => {
+          const active = b === btn;
+          if (active) {
+            b.classList.remove("bg-light-surface-container-lowest", "text-light-on-surface");
+            b.classList.add("bg-light-secondary-container", "text-light-on-secondary-container");
+          } else {
+            b.classList.add("bg-light-surface-container-lowest", "text-light-on-surface");
+            b.classList.remove("bg-light-secondary-container", "text-light-on-secondary-container");
+          }
+        });
+        renderAll();
+      });
+    });
+
+    document.getElementById("diff-only-toggle").addEventListener("change", (e) => {
+      diffOnly = e.target.checked;
+      renderTable();
+    });
+
+    document.getElementById("compare-search-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      window.location.href = "../watch-catalogue/WatchCatalogue.html";
+    });
+
+    renderAll();
+  </script>
+
+
+</body></html>

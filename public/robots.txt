@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update sitemap URL to your deployed production domain if hosting on a custom domain
+Sitemap: /sitemap.xml

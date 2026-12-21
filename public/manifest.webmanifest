@@ -1,0 +1,10 @@
+{
+  "name": "Caliber Archive – Horological Reference Index",
+  "short_name": "Caliber Archive",
+  "description": "Independent horological reference index, watch catalogue, brand heritage chronicle, and side-by-side movement comparison bench.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A0B10",
+  "theme_color": "#1A0B10",
+  "lang": "en"
+}

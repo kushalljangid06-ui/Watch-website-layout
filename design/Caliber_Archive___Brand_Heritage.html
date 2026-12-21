@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caliber Archive — Brand Heritage &amp; History</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eeb29dc66375a29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#E6C27A',
+        'light-on-primary': '#261802',
+        'light-primary-container': '#C9A255',
+        'light-on-primary-container': '#1F1300',
+        'light-secondary': '#E07A5F',
+        'light-on-secondary': '#1F0B06',
+        'light-secondary-container': '#471E16',
+        'light-on-secondary-container': '#F5B8A8',
+        'light-tertiary': '#95E1ED',
+        'light-on-tertiary': '#00363D',
+        'light-tertiary-container': '#004C55',
+        'light-on-tertiary-container': '#CFF8FF',
+        'light-error': '#FFB4AB',
+        'light-on-error': '#690005',
+        'light-error-container': '#93000A',
+        'light-on-error-container': '#FFDAD6',
+        'light-background': '#1A0B10',
+        'light-on-background': '#FAF3E8',
+        'light-surface': '#1A0B10',
+        'light-surface-dim': '#12060A',
+        'light-surface-bright': '#2D141D',
+        'light-surface-container-lowest': '#2D141D',
+        'light-surface-container-low': '#241017',
+        'light-surface-container': '#381A24',
+        'light-surface-container-high': '#45212D',
+        'light-surface-container-highest': '#542937',
+        'light-on-surface': '#FAF3E8',
+        'light-surface-variant': '#3D1D28',
+        'light-on-surface-variant': '#D4B8BF',
+        'light-outline': '#8A5666',
+        'light-outline-variant': '#4A2331',
+        'light-inverse-surface': '#FAF3E8',
+        'light-inverse-on-surface': '#1A0B10',
+        'light-inverse-primary': '#6F3312',
+        'dark-primary': '#E6C27A',
+        'dark-on-primary': '#261802',
+        'dark-primary-container': '#C9A255',
+        'dark-on-primary-container': '#1F1300',
+        'dark-secondary': '#E07A5F',
+        'dark-on-secondary': '#1F0B06',
+        'dark-secondary-container': '#471E16',
+        'dark-on-secondary-container': '#F5B8A8',
+        'dark-tertiary': '#95E1ED',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#004C55',
+        'dark-on-tertiary-container': '#CFF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A0B10',
+        'dark-on-background': '#FAF3E8',
+        'dark-surface': '#1A0B10',
+        'dark-surface-dim': '#12060A',
+        'dark-surface-bright': '#2D141D',
+        'dark-surface-container-lowest': '#2D141D',
+        'dark-surface-container-low': '#241017',
+        'dark-surface-container': '#381A24',
+        'dark-surface-container-high': '#45212D',
+        'dark-surface-container-highest': '#542937',
+        'dark-on-surface': '#FAF3E8',
+        'dark-surface-variant': '#3D1D28',
+        'dark-on-surface-variant': '#D4B8BF',
+        'dark-outline': '#8A5666',
+        'dark-outline-variant': '#4A2331',
+        'dark-inverse-surface': '#FAF3E8',
+        'dark-inverse-on-surface': '#1A0B10',
+        'dark-inverse-primary': '#6F3312',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&amp;family=Outfit:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Archival Masthead (Shell Parity with WatchCatalogue) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-gutter-md">
+          <a href="../watch-catalogue/WatchCatalogue.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary text-light-on-primary border border-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">watch</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Caliber Archive</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tracking-wide" data-design-text-token="mono-md">Horological Reference Index</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../watch-catalogue/WatchCatalogue.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Catalogue</a>
+          <a href="#top" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Brand Heritage</a>
+          <a href="../movement-comparison/MovementComparison.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Compare Movements</a>
+          <a href="../watch-catalogue/WatchCatalogue.html#dossiers-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Editorial Dossiers</a>
+          <a href="../watch-catalogue/WatchCatalogue.html#catalogue-section" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Watchbox</span>
+            <span class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums border border-light-outline-variant" data-design-text-token="mono-md">0</span>
+          </a>
+        </nav>
+
+        <!-- Searchbar -->
+        <div class="w-full sm:w-80">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="heritage-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-sm focus-within:border-light-primary transition-colors duration-state-change">
+            <input id="search-input-01" type="search" aria-label="Search references, makers, or calibers" placeholder="Search Ref. 6263, Calatrava, Valjoux..." class="w-full bg-transparent border-0 py-gutter-sm pl-gutter-md pr-10 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="absolute right-2 inline-flex items-center justify-center w-7 h-7 rounded-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Heritage Editorial Hero -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Archival Monograph · Est. 1984 in Geneva</span>
+                <h1 class="font-headline text-display-lg-mobile xl:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                  Preserving the Mechanical Record
+                </h1>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                  Founded as a private reference ledger on Rue du Rhône, Caliber Archive documents unretouched vintage dials, observatory chronometers, and independent ateliers for collectors and auction researchers.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <!-- COMPONENT: button-primary -->
+                <a href="#chronicle-timeline" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container hover:border-light-primary-container transition-colors duration-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Read the Chronicle</span>
+                </a>
+                <!-- COMPONENT: button-secondary -->
+                <a href="../watch-catalogue/WatchCatalogue.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse Catalogue</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+                <div class="aspect-[16/9] bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDc1iXRK4XmLSv_wgWzyX35VTFr7vqTlxZZq4Pcd7H-pZOG6RybGjGSx-Q8dhmCXsF4Si9S84p527CTxjp4tK-oGnyyKw4pn74CMcaVt3sBNyeV1ezCXp3FF2ASmOSpanH5vyoe6oWkbcYoOlpLtcOaQ-SEFZU9zkwLopy-Gy2lULymgSx9MB_9sN2Xwzxm2Ug-m4Jw4zlFtXNQBkPc2Pod39xC787MrxTTJreLSGXF6eYhoEN8KSPb2E4o-vUUJFL6_8x3" alt="Traditional Swiss watchmaker oak workbench in Geneva with brass loupe, vintage movement bridges, and archival blueprints" class="w-full h-full object-cover" data-stitch-original-src="d9333b287e2d607f===../../images/heritage_atelier_workbench.jpg">
+                </div>
+                <figcaption class="px-gutter-lg py-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Inspection Bench No. 2 — Geneva Archival Workshop</span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">46.2044° N, 6.1432° E</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Archival Story & Founding Methodology -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Our Story · Rue du Rhône to Zurich</span>
+                <h2 class="font-headline text-headline-lg-mobile xl:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                  Built from Auction Ledgers &amp; Watchmaker Benches
+                </h2>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                In the autumn of 1984, Geneva cataloguer Henri Delacroix began transcribing serial ranges, case hallmark stamps, and observatory timing sheets into bound vellum ledgers. At a time when mechanical watchmaking was eclipsed by quartz, those notebooks preserved the exact dial fonts and movement tolerances of mid-century Switzerland.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Four decades later, Caliber Archive pairs those physical ledgers with calibrated macro photography and dimensional schematics—allowing collectors to verify a reference by lug-to-lug geometry, caliber architecture, and documented provenance.
+              </p>
+
+              <!-- Three Archival Standards -->
+              <div class="grid grid-cols-1 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary mt-0.5" aria-hidden="true">menu_book</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Primary Source Verification</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Every entry is cross-referenced against manufacture extracts and historical sale catalogues.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary mt-0.5" aria-hidden="true">straighten</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Calibrated Dimensional Records</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Case diameter, lug-to-lug span, and crystal profile measured to a tenth of a millimeter.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dual Archival Plates -->
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+                <div class="aspect-[4/3] bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFEKveWz7_Aj7NuCNjEKvQHTlocKbu5upTn2XjxXRK0lNWbVJbjmBiOZ-WQzMDd1EfsVEcJiVMufLAkOClDaVBUexiqU-Zp2nR7qKaObguRerN9PPdvVJcEHcSKkOxzm9arJQRIxdabFwFstMdzJ9czljHJbGBUzs-9x0t6UgYZ2TGASzve8uenAsKeFlU2YEHPNx7yOppFWajiJEYV9Ej8qsD9aw7ABfyFZdS6t1zzG4nqeSlaf6xNZeydDsIJSs" alt="Open vintage leather-bound horological archive ledger with handwritten reference numbers beside a brass pocket chronometer" class="w-full h-full object-cover" data-stitch-original-src="7c7de512dc10d08e===../../images/heritage_geneva_ledger.jpg">
+                </div>
+                <figcaption class="p-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Plate 01 · Ledger IV (1984)</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Original Geneva serial index recording Patek Philippe Ref. 1518 and Vacheron 6087 case numbers.</span>
+                </figcaption>
+              </figure>
+
+              <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+                <div class="aspect-[4/3] bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzklrnZgU2UXzJr7ky0OaRC-C-87hmMd2Guj5-LWErVKb3VjttUsl_b3Rhl5PNdLTU0IrmZGxoYKjTEKi-h1DYQwrhzFwrK8vwqR7O4lLg-GloHjEyW8C5QlEsN4awQ4Tnst3ZBEBsWczy5WSpef4wzPqjdAyCc-_Ns9llo4-Rt7sJiVr5kgi5NV3_-vnvuWLfdnm0fFOyLEAy6iyqtE4Sag1d1ayZxZb-IEWYuSXgQBTl4HXWQ-eUuzTXCtjaRfWA9Ss" alt="Watchmaker gloved hands inspecting a vintage gold chronograph movement with fine brass tweezers" class="w-full h-full object-cover" data-stitch-original-src="bdb7608ae0af7fa1===../../images/heritage_watchmaker_loupe.jpg">
+                </div>
+                <figcaption class="p-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Plate 02 · Caliber Inspection</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Non-invasive bridge and escapement inspection conducted prior to archival cataloguing.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Chronological History Timeline -->
+      <section id="chronicle-timeline" class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg pb-gutter-md border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Chronology · 1948–2026</span>
+              <h2 class="font-headline text-headline-lg-mobile xl:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Milestones of the Archive
+              </h2>
+            </div>
+
+            <!-- Era Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter timeline by era">
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-era-filter="all" class="timeline-era-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">All Eras</span>
+              </button>
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-era-filter="observatory" class="timeline-era-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">1945–1967</span>
+              </button>
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-era-filter="founding" class="timeline-era-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">1970–1998</span>
+              </button>
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-era-filter="modern" class="timeline-era-btn inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">2000–2026</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="timeline-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Timeline cards rendered via JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Curators & Archival Leadership -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Curatorial Board</span>
+            <h2 class="font-headline text-headline-lg-mobile xl:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Stewards of the Index
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every reference published in Caliber Archive is reviewed by our Geneva, Zurich, and Neuchâtel specialists.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCddsyXgN_2QzJyvHgGA2sGi321m2LDrwOUFRkyQxVcZwmfnB0BNjbDjHnOFHKDU_0c6fsA_WFY682GpCsNm1xTwgW-J3mmFRaoXTBgDtvsCCYEuLTV8X1yXZY92-LkvIJKuHan6Rn39PvRs_6EaR44jGNY2ywXyfC_7TgSnUXoOi9RDfZdyQdfUD-2Z6hBdPs4RcKS1dSfofCKs2pTW3Xx-P_OE1uPLEgjGhuclGn9qGFzYyMBxw" alt="Portrait of Henri Delacroix, Founder and Chief Horologist" class="w-full h-full object-cover object-top" data-stitch-original-src="415294ece16ebfc2===../../images/curator_henri.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Geneva · Est. 1984</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Henri Delacroix</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Founder &amp; Chief Horologist. Former department head specializing in mid-century perpetual calendars.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZ31XIDpn0QBO7McKtw3Pc7CWCGX4nXNPe-QTmO2CTJSLtNHtUb4hJcKJDpT9sxp3gs0bHUVxMfDzqfjWVoY1bQKLwi_mfgTGM9KJQm65YGfzOlYdDgvDmUUPeaADSiocsePm1YOYTo-Qqm3Pjhfu9gBfhA3dSVciejeZ90X9OSzJ59pBdRdHX1S_2biiNF9LlwtUtOeYYSvKo8sHS4EE85ABnTqFg7PLaBEJyj5ctSFjJyus3IQ" alt="Portrait of Clara Vaucher, Director of Provenance" class="w-full h-full object-cover object-top" data-stitch-original-src="451289ac7ddf27be===../../images/curator_clara.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Zurich · Provenance</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Clara Vaucher</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Director of Provenance &amp; Auction Records. Oversees manufacture extract verification and sale lineage.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[4/3] bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkfEkoreCExNkIaBejotWvzSvvjQy994ViNruAsaloypr73WJRKKSHMWnZsL6HYJkT9IuWFzmH3aoMEDdgml54WJi-r_ghJ7ZnWNLfcOUEBwBKeXIqQFxXp0dGlYhlJeKeMdFWcRC0mqGVrO8i27t-lJSN0pJdMUympT3OLINweDMsM5v0LbvVepa1N20Zwod_rA6k0T01rpVFxfV_voMs3y0OyV7SZL2NqRWXYuy1W0tl1bqumE8" alt="Portrait of Matteo Bellini, Lead Movement Archivist" class="w-full h-full object-cover object-top" data-stitch-original-src="6205b1fa2a5f6be0===../../images/curator_matteo.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Neuchâtel · Calibers</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Matteo Bellini</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lead Movement Archivist. Documents observatory chronometers, escapement geometry, and independent makers.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Call to Action -->
+      <section class="bg-light-surface-container-low">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-xl">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Explore the Documented References</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Filter all catalogued references by complication, caliber architecture, era, and case diameter.
+            </p>
+          </div>
+          <a href="../watch-catalogue/WatchCatalogue.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Open Reference Catalogue</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Archival Footer (Shell Parity with WatchCatalogue) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Caliber Archive</span>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Independent horological reference index · Geneva &amp; Zurich archival records.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg font-mono text-mono-md text-light-on-surface-variant tabular-nums">
+          <span data-design-text-token="mono-md">Edition 2026.4</span>
+          <span data-design-text-token="mono-md">9 Catalogued References</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const MILESTONES = [
+      {
+        year: "1948",
+        era: "observatory",
+        tag: "Horological Milestone",
+        title: "The Post-War Perpetual Chronograph",
+        body: "Patek Philippe Ref. 1518 enters series production in Geneva, establishing the benchmark for complicated wristwatches that later anchors our first archive ledger."
+      },
+      {
+        year: "1964",
+        era: "observatory",
+        tag: "Observatory Trials",
+        title: "Zenith of Mechanical Chronometry",
+        body: "Geneva and Neuchâtel observatory trials record unprecedented precision from manual and automatic chronometer calibers prior to the quartz transition."
+      },
+      {
+        year: "1984",
+        era: "founding",
+        tag: "Archive Founding",
+        title: "First Ledger on Rue du Rhône",
+        body: "Henri Delacroix opens Caliber & Co. as a private reference library, indexing serial numbers, case hallmarks, and original dial typography."
+      },
+      {
+        year: "1998",
+        era: "founding",
+        tag: "Independent Atelier",
+        title: "Documenting the Independent Revival",
+        body: "The archive expands to track early contemporary masters—cataloguing small-batch movements in German silver, tantalum, and grand feu enamel."
+      },
+      {
+        year: "2016",
+        era: "modern",
+        tag: "Zurich Integration",
+        title: "Unified European Auction Lineage",
+        body: "Merging Geneva workshop notes with Zurich sale records creates a continuous provenance chain across four decades of collector auctions."
+      },
+      {
+        year: "2026",
+        era: "modern",
+        tag: "Open Index",
+        title: "Edition 2026.4 Public Catalogue",
+        body: "Caliber Archive opens its digital monograph and specification filter index to collectors, researchers, and curators worldwide."
+      }
+    ];
+
+    let activeEra = "all";
+
+    function renderTimeline() {
+      const grid = document.getElementById("timeline-grid");
+      const items = activeEra === "all" ? MILESTONES : MILESTONES.filter((m) => m.era === activeEra);
+      grid.innerHTML = items.map((m) => `
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">${m.year}</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">${m.tag}</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">${m.title}</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${m.body}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".timeline-era-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeEra = btn.dataset.eraFilter;
+        document.querySelectorAll(".timeline-era-btn").forEach((b) => {
+          const isCurrent = b.dataset.eraFilter === activeEra;
+          b.setAttribute("aria-pressed", isCurrent ? "true" : "false");
+          if (isCurrent) {
+            b.classList.remove("bg-light-surface-container-lowest", "text-light-on-surface", "border-light-outline-variant");
+            b.classList.add("bg-light-primary", "text-light-on-primary", "border-light-primary");
+          } else {
+            b.classList.add("bg-light-surface-container-lowest", "text-light-on-surface", "border-light-outline-variant");
+            b.classList.remove("bg-light-primary", "text-light-on-primary", "border-light-primary");
+          }
+        });
+        renderTimeline();
+      });
+    });
+
+    document.getElementById("heritage-search-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      window.location.href = "../watch-catalogue/WatchCatalogue.html";
+    });
+
+    renderTimeline();
+  </script>
+
+
+</body></html>

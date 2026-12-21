@@ -1,0 +1,1039 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caliber Archive — Watch Discovery &amp; Reference Catalogue (Botanical Jade &amp; Terracotta)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eeb29dc66375a29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#E6C27A',
+        'light-on-primary': '#261802',
+        'light-primary-container': '#C9A255',
+        'light-on-primary-container': '#1F1300',
+        'light-secondary': '#E07A5F',
+        'light-on-secondary': '#1F0B06',
+        'light-secondary-container': '#471E16',
+        'light-on-secondary-container': '#F5B8A8',
+        'light-tertiary': '#95E1ED',
+        'light-on-tertiary': '#00363D',
+        'light-tertiary-container': '#004C55',
+        'light-on-tertiary-container': '#CFF8FF',
+        'light-error': '#FFB4AB',
+        'light-on-error': '#690005',
+        'light-error-container': '#93000A',
+        'light-on-error-container': '#FFDAD6',
+        'light-background': '#1A0B10',
+        'light-on-background': '#FAF3E8',
+        'light-surface': '#1A0B10',
+        'light-surface-dim': '#12060A',
+        'light-surface-bright': '#2D141D',
+        'light-surface-container-lowest': '#2D141D',
+        'light-surface-container-low': '#241017',
+        'light-surface-container': '#381A24',
+        'light-surface-container-high': '#45212D',
+        'light-surface-container-highest': '#542937',
+        'light-on-surface': '#FAF3E8',
+        'light-surface-variant': '#3D1D28',
+        'light-on-surface-variant': '#D4B8BF',
+        'light-outline': '#8A5666',
+        'light-outline-variant': '#4A2331',
+        'light-inverse-surface': '#FAF3E8',
+        'light-inverse-on-surface': '#1A0B10',
+        'light-inverse-primary': '#6F3312',
+        'dark-primary': '#E6C27A',
+        'dark-on-primary': '#261802',
+        'dark-primary-container': '#C9A255',
+        'dark-on-primary-container': '#1F1300',
+        'dark-secondary': '#E07A5F',
+        'dark-on-secondary': '#1F0B06',
+        'dark-secondary-container': '#471E16',
+        'dark-on-secondary-container': '#F5B8A8',
+        'dark-tertiary': '#95E1ED',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#004C55',
+        'dark-on-tertiary-container': '#CFF8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A0B10',
+        'dark-on-background': '#FAF3E8',
+        'dark-surface': '#1A0B10',
+        'dark-surface-dim': '#12060A',
+        'dark-surface-bright': '#2D141D',
+        'dark-surface-container-lowest': '#2D141D',
+        'dark-surface-container-low': '#241017',
+        'dark-surface-container': '#381A24',
+        'dark-surface-container-high': '#45212D',
+        'dark-surface-container-highest': '#542937',
+        'dark-on-surface': '#FAF3E8',
+        'dark-surface-variant': '#3D1D28',
+        'dark-on-surface-variant': '#D4B8BF',
+        'dark-outline': '#8A5666',
+        'dark-outline-variant': '#4A2331',
+        'dark-inverse-surface': '#FAF3E8',
+        'dark-inverse-on-surface': '#1A0B10',
+        'dark-inverse-primary': '#6F3312',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    Object.assign(globalThis.tailwind.config.theme.extend.colors, {
+      'light-primary': '#F4A261',
+      'light-on-primary': '#261002',
+      'light-primary-container': '#E76F51',
+      'light-on-primary-container': '#FFFFFF',
+      'light-secondary': '#E9C46A',
+      'light-on-secondary': '#241B02',
+      'light-secondary-container': '#2E4F3D',
+      'light-on-secondary-container': '#E9C46A',
+      'light-background': '#081C15',
+      'light-on-background': '#ECFDF5',
+      'light-surface': '#081C15',
+      'light-surface-dim': '#05120D',
+      'light-surface-bright': '#16362B',
+      'light-surface-container-lowest': '#16362B',
+      'light-surface-container-low': '#0F2920',
+      'light-surface-container': '#1E4638',
+      'light-surface-container-high': '#255444',
+      'light-surface-container-highest': '#2E6351',
+      'light-on-surface': '#ECFDF5',
+      'light-surface-variant': '#1B4332',
+      'light-on-surface-variant': '#A7C4B5',
+      'light-outline': '#52796F',
+      'light-outline-variant': '#2D5244'
+    });
+    Object.assign(globalThis.tailwind.config.theme.extend.fontFamily, {
+      'display': ['"Fraunces"', 'serif'],
+      'headline': ['"Fraunces"', 'serif'],
+      'title': ['"Work Sans"', 'sans-serif'],
+      'body': ['"Work Sans"', 'sans-serif'],
+      'label': ['"Work Sans"', 'sans-serif'],
+      'mono': ['"Roboto Mono"', 'monospace']
+    });
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Work+Sans:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Archival Masthead -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-gutter-md">
+          <a href="#top" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary text-light-on-primary border border-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">watch</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Caliber Archive</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tracking-wide" data-design-text-token="mono-md">Horological Reference Index</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#catalogue-section" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Catalogue</a>
+          <a href="../brand-heritage/BrandHeritage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Brand Heritage</a>
+          <a href="../movement-comparison/MovementComparison.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Compare Movements</a>
+          <a href="#dossiers-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change" data-design-text-token="label-lg">Editorial Dossiers</a>
+          <button type="button" id="nav-watchbox-btn" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface pb-1 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Watchbox</span>
+            <span id="watchbox-count-badge" class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums border border-light-outline-variant" data-design-text-token="mono-md">0</span>
+          </button>
+        </nav>
+
+        <!-- Searchbar -->
+        <div class="w-full sm:w-80">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="catalogue-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-sm focus-within:border-light-primary transition-colors duration-state-change">
+            <input id="search-input-01" type="search" aria-label="Search references, makers, or calibers" placeholder="Search Ref. 6263, Calatrava, Valjoux..." class="w-full bg-transparent border-0 py-gutter-sm pl-gutter-md pr-10 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="absolute right-2 inline-flex items-center justify-center w-7 h-7 rounded-sm text-light-on-surface-variant hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Editorial-First Discovery Hero & Curated Dossiers -->
+      <section id="dossiers-section" class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1400px] mx-auto px-page-margin py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+            <!-- Lead Collector's Dossier -->
+            <div class="lg:col-span-7 flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+              <div class="grid grid-cols-1 md:grid-cols-12 h-full">
+                <div class="md:col-span-6 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-md">
+                    <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Dossier No. 04 · Curated Archive</span>
+                    <h1 class="font-headline text-display-lg-mobile xl:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                      Geneva Observatory Trials (1945–1967)
+                    </h1>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                      Before quartz reshaped chronometry, Geneva and Neuchâtel trials pushed manual-winding calibers to sub-second tolerances with Breguet overcoils and Guillaume balances.
+                    </p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                    <!-- COMPONENT: button-with-icon -->
+                    <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" data-collection-trigger="Observatory Trials" type="button" class="collection-trigger inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-secondary text-light-on-secondary border border-light-secondary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface transition-colors duration-state-change ease-state-change">
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+                      <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Dossier</span>
+                    </button>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3 Indexed References</span>
+                  </div>
+                </div>
+                <div class="md:col-span-6 relative min-h-[260px] bg-light-surface-container border-t md:border-t-0 md:border-l border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCURQDniis5KCfwHonuoAeyuk-N3wE3c-k-Awa5-p8gEIiLMb4Z3hWYxkinaBABOCQb0a_9FTp2PDZEgZj-rrOcOOzoTcd6DCuf8y1jamhjtl-m9qZet30tVeYQMteaMzrNHrk_GtpRa7ScUn8n2dzctLtCsGdZXMD_BJYdV2tREz1tdg3Tz9qPpg7pz4W1PTsFfh9gKWwcTlOWkM5y8Soad5eGKd9K2G4LWa_5rxIVR91LxSYaz6oXQBdpoNyEg8v35Q" alt="Macro view of a vintage 1950s Swiss mechanical observatory movement with brass bridges and blued steel screws" class="w-full h-full object-cover" data-stitch-original-src="3df72d417ab400d9===../../images/hero_observatory_dossier.jpg">
+                </div>
+              </div>
+            </div>
+
+            <!-- Two Curated Editorial Collection Cards -->
+            <div class="lg:col-span-5 grid grid-cols-1 gap-gutter-lg">
+              <!-- COMPONENT: card-action -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Dossier No. 05 · 4 References</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">1941–1971</span>
+                  </div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mid-Century Column-Wheel Chronographs</h2>
+                </header>
+                <div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Valjoux 72, Calibre 13ZN, and Lemania-based architecture paired with tachymeter scales and sculpted lugs.
+                  </p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <button type="button" data-collection-trigger="Mid-Century Chronographs" class="collection-trigger inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                    <span data-design-text-token="label-lg">Filter Collection</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- COMPONENT: card-action -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Dossier No. 06 · 3 References</span>
+                    <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">1972–2024</span>
+                  </div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Architectural &amp; Independent Horology</h2>
+                </header>
+                <div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Integrated steel icons and contemporary independent ateliers working in tantalum, grand feu enamel, and German silver.
+                  </p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                  <button type="button" data-collection-trigger="Architectural &amp; Independent" class="collection-trigger inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                    <span data-design-text-token="label-lg">Filter Collection</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Catalogue: Sticky Left Spec Rail + 3-Column Watch Grid -->
+      <section id="catalogue-section" class="max-w-[1400px] mx-auto px-page-margin py-section">
+        <div class="flex flex-col lg:flex-row gap-gutter-xl items-start">
+
+          <!-- Sticky Left Specification Rail -->
+          <aside aria-label="Catalogue specification filters" class="w-full lg:w-[280px] shrink-0 lg:sticky lg:top-24 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">tune</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Specifications</h2>
+              </div>
+              <button id="clear-all-filters-btn" type="button" class="font-label text-label-md text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm" data-design-text-token="label-md">
+                Reset
+              </button>
+            </div>
+
+            <!-- Filter Group: Complication -->
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Complication</h3>
+              <div class="flex flex-wrap gap-gutter-xs" id="filter-complications">
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="complication" data-filter-value="Chronograph" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Chronograph</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="complication" data-filter-value="Perpetual Calendar" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Perpetual Calendar</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="complication" data-filter-value="Chronometer" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Chronometer</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="complication" data-filter-value="Time-Only" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Time-Only</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Filter Group: Movement -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <h3 class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Movement</h3>
+              <div class="flex flex-col gap-gutter-xs" id="filter-movement">
+                <label class="flex items-center justify-between gap-gutter-sm py-1 cursor-pointer">
+                  <span class="flex items-center gap-gutter-sm">
+                    <input type="checkbox" data-filter-group="movement" data-filter-value="Manual Winding" class="filter-checkbox rounded-xs border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Manual Winding</span>
+                  </span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">5</span>
+                </label>
+                <label class="flex items-center justify-between gap-gutter-sm py-1 cursor-pointer">
+                  <span class="flex items-center gap-gutter-sm">
+                    <input type="checkbox" data-filter-group="movement" data-filter-value="Automatic" class="filter-checkbox rounded-xs border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Automatic</span>
+                  </span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">2</span>
+                </label>
+                <label class="flex items-center justify-between gap-gutter-sm py-1 cursor-pointer">
+                  <span class="flex items-center gap-gutter-sm">
+                    <input type="checkbox" data-filter-group="movement" data-filter-value="Micro-Rotor" class="filter-checkbox rounded-xs border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Micro-Rotor</span>
+                  </span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">2</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter Group: Era -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <h3 class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Era</h3>
+              <div class="flex flex-wrap gap-gutter-xs" id="filter-era">
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="era" data-filter-value="1940s–1950s" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">1940s–1950s</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="era" data-filter-value="1960s–1970s" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">1960s–1970s</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="era" data-filter-value="Contemporary Indie" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Contemporary Indie</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Filter Group: Case Diameter -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <h3 class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Case Diameter</h3>
+              <div class="flex flex-wrap gap-gutter-xs" id="filter-size">
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="size" data-filter-value="&lt;=35" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">≤ 35 mm</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="size" data-filter-value="36-38" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">36–38 mm</span>
+                </button>
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter-group="size" data-filter-value="39+" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">39+ mm</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Catalogue Column -->
+          <div class="flex-1 w-full flex flex-col gap-gutter-lg">
+
+            <!-- Catalogue Toolbar -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Reference Catalogue</h2>
+                <span id="results-count-label" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums px-gutter-sm py-0.5 bg-light-surface-container rounded-xs border border-light-outline-variant" data-design-text-token="mono-md">9 References</span>
+                <div id="active-filter-chips" class="flex flex-wrap items-center gap-gutter-xs"></div>
+              </div>
+
+              <div class="flex items-center gap-gutter-sm">
+                <label for="sort-select" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sort by</label>
+                <select id="sort-select" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs pl-gutter-md pr-8 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                  <option value="year-asc">Year: Oldest First</option>
+                  <option value="year-desc">Year: Newest First</option>
+                  <option value="estimate-desc">Estimate: High to Low</option>
+                  <option value="size-asc">Case Size: Smallest</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- 3-Column Watch Reference Grid -->
+            <div id="watch-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Cards rendered via script below -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-section text-center flex flex-col items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[36px] text-light-on-surface-variant" aria-hidden="true">watch_off</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No matching references</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+                No timepieces in the current archive match that combination of caliber, era, and case diameter.
+              </p>
+              <!-- COMPONENT: button-secondary -->
+              <button id="empty-reset-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Clear Filters</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Archival Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1400px] mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Caliber Archive</span>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Independent horological reference index · Geneva &amp; Zurich archival records.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg font-mono text-mono-md text-light-on-surface-variant tabular-nums">
+          <span data-design-text-token="mono-md">Edition 2026.4</span>
+          <span data-design-text-token="mono-md">9 Catalogued References</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Reference Inspection Drawer / Modal -->
+  <div id="inspect-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-watch-title" class="fixed inset-0 z-50 flex items-center justify-end bg-light-on-surface/40">
+    <div class="w-full max-w-xl min-h-screen bg-light-surface border-l border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg overflow-y-auto max-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <span id="modal-ref-badge" class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">Ref. 1518</span>
+          <button id="close-modal-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close reference dossier" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="aspect-[4/3] bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden">
+          <img id="modal-image" src alt class="w-full h-full object-cover">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <p id="modal-maker" class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">Patek Philippe</p>
+          <h2 id="modal-watch-title" class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Perpetual Calendar Chronograph</h2>
+          <p id="modal-summary" class="font-body text-body-md text-light-on-surface-variant text-pretty mt-gutter-xs" data-design-text-token="body-md"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Caliber</span>
+            <span id="modal-caliber" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md"></span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dimensions</span>
+            <span id="modal-dimensions" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md"></span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Frequency &amp; Reserve</span>
+            <span id="modal-frequency" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md"></span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Auction Estimate</span>
+            <span id="modal-estimate" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+        <button id="modal-bookmark-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark_border</span>
+          <span id="modal-bookmark-label" class="font-label text-label-lg" data-design-text-token="label-lg">Save to Watchbox</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="e0c79c8ae67c3df5===../../images/watch_patek_1518.jpg|||9efd43b2dbc52067===../../images/watch_vc_6087.jpg|||8c8308448e89b086===../../images/watch_ug_polerouter.jpg|||c4ff948527acd6d7===../../images/watch_omega_constellation.jpg|||946d383bc6d31429===../../images/watch_rolex_6263.jpg|||e1deb9e8f9b57ca8===../../images/watch_ap_5402.jpg|||ac0cd6a00a6e8fb9===../../images/watch_breguet_souscription.jpg|||07fb0f7483d66bcf===../../images/watch_lange_1815.jpg|||f6a255e225a77709===../../images/watch_journe_bleu.jpg">
+    const WATCHES = [
+      {
+        id: "pp-1518",
+        maker: "Patek Philippe",
+        model: "Perpetual Calendar Chronograph",
+        ref: "Ref. 1518",
+        year: 1948,
+        era: "1940s–1950s",
+        collection: "Mid-Century Chronographs",
+        complication: "Perpetual Calendar",
+        movement: "Manual Winding",
+        caliber: "Cal. 13-130 Q",
+        diameter: 35.0,
+        lugToLug: 42.5,
+        thickness: 12.8,
+        frequency: "18,000 vph · 48h",
+        caseMaterial: "18k Rose Gold",
+        estimate: 1450000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDnwvHq_mLPMGK5yJs9amsvHscJzTrCD6uQgJ6B4xeOr4VcHqpzCuREBmWbe7ecy5c5h-jwYFugBZEpcelF2bNmBgLIaD1PjwXsCAfwQZUElj0aSegMw8TZRh96NuZSKiOZ-BKgeHYjLd9Ow6rSzck8vDE_KdQNlPHqu5qOsBZgHm8ndVsYXSFI-9V23UMSkebxDyHB0CAdhqXqdARPYxBzJp6TJyti_crITOns9-8J41jhMOcodKsUdYU",
+        notes: "The world's first serially produced perpetual calendar chronograph, pairing a Valjoux-derived column-wheel architecture with day-date apertures and moonphase."
+      },
+      {
+        id: "vc-6087",
+        maker: "Vacheron Constantin",
+        model: "Cornes de Vache Chronograph",
+        ref: "Ref. 6087",
+        year: 1955,
+        era: "1940s–1950s",
+        collection: "Mid-Century Chronographs",
+        complication: "Chronograph",
+        movement: "Manual Winding",
+        caliber: "Cal. 492",
+        diameter: 35.0,
+        lugToLug: 43.0,
+        thickness: 11.4,
+        frequency: "18,000 vph · 45h",
+        caseMaterial: "18k Yellow Gold",
+        estimate: 185000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDTAurgEU0jK37Iej3Qb_CWgFLtlpupqlPZC4eRTsmIEBgeZTxxbOX6Y5LXQdKdvoj3i_qkKcmQO1GV6yyoQhbQqw-Y__RqfAF0FotdMdsc02YrcsFkHW0r1VoU8a5aM1_aGLZ674HeQz6sxOjngyIeGtInGmk_0GiV9sudteJ6SjuDfcHBjeA4qWbUA6QVEHDG7fq-fP6tqmAF06JkJ_ThywMd1TgT2HMLYSDS-OleEGDk03lT7w",
+        notes: "One of only 36 examples produced with sculpted teardrop lugs and an antimagnetic soft-iron inner cap."
+      },
+      {
+        id: "ug-polerouter",
+        maker: "Universal Genève",
+        model: "Polerouter Sector Dial",
+        ref: "Ref. 204610",
+        year: 1958,
+        era: "1940s–1950s",
+        collection: "Observatory Trials",
+        complication: "Chronometer",
+        movement: "Micro-Rotor",
+        caliber: "Cal. 215-2",
+        diameter: 35.5,
+        lugToLug: 43.2,
+        thickness: 9.8,
+        frequency: "18,000 vph · 57h",
+        caseMaterial: "Stainless Steel",
+        estimate: 6800,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBhwfWsnBD3wZTSDXEP3bGW85uH9k38ZMI-_VG0igZsuNCMtVWu0qBGgV6wPHSM4g6JCkZ7pTWh9VW49zZIuf8sKgrffM5BM1O1yY6Soa5JbFzmcjzhN5I7CjYCEgkieeS1metFG8gpxHHH0f4_5qR7t022L8HZOTkUTtA5tKKMcCOsMnO6yYAMT9IvLipPspsfxQ28dTrqyi43UfAiWAXSliy53SPn1o53F2a6sU7j515o6aZ6ERykMT_hnQ",
+        notes: "Designed by a young Gérald Genta for SAS transpolar flights, powered by Universal Genève's patented micro-rotor automatic caliber."
+      },
+      {
+        id: "omega-constellation",
+        maker: "Omega",
+        model: "Constellation Pie-Pan",
+        ref: "Ref. 168.005",
+        year: 1964,
+        era: "1960s–1970s",
+        collection: "Observatory Trials",
+        complication: "Chronometer",
+        movement: "Automatic",
+        caliber: "Cal. 561",
+        diameter: 34.5,
+        lugToLug: 42.0,
+        thickness: 10.6,
+        frequency: "19,800 vph · 50h",
+        caseMaterial: "18k Yellow Gold",
+        estimate: 9400,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBWVsHd23ZxNMlYWGM4Ei3N-lxrDtrx_r5-prRYXixlhWX4eoS-RyjnhEOE5T1Kl_u1PDK6JwvdXJfI2Xm7M5x-Z0aDDdhYUUpvwLmIrMOkQUPKMCoxJ9u_4QMsoiUAVZ3bDpZDR9wvA9qq7JUEMoOOelgpG7TnRdqOfo46bEoARlDb41KYHDhOwiSy-U0ZzdET3TyQFm7yRmXRdwKMjKMznMf4qmR6mWEbd8fj4Xas37zrulyHMgfDI-_K9CK9eCEG0to",
+        notes: "Dog-leg lug geometry framing a twelve-sided champagne pie-pan dial with onyx-inlaid indices and Observatory medallion caseback."
+      },
+      {
+        id: "rolex-6263",
+        maker: "Rolex",
+        model: "Cosmograph Daytona",
+        ref: "Ref. 6263",
+        year: 1971,
+        era: "1960s–1970s",
+        collection: "Mid-Century Chronographs",
+        complication: "Chronograph",
+        movement: "Manual Winding",
+        caliber: "Cal. 727",
+        diameter: 37.0,
+        lugToLug: 44.5,
+        thickness: 13.4,
+        frequency: "21,600 vph · 48h",
+        caseMaterial: "Stainless Steel",
+        estimate: 92000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrB6sJaS29Kf0gEVTfva2ApG7yovpR5-m9U35Oa4N1bavzlhSgRp1ldH-JGL8VPklXG8nanWywPBjlT3pUUgoKFMaxDj47v-63NCkDBm7KbQA1d64PPRQfb1NCsJR4B3Z8PivfOISPcim7WEKITJhh9C7z6MBA5DOx5b9b6Ll4hMAy5zmt5kRx5-kxzWYYzTD2HZmOmZ93Z76WgXzhR2A9zubyrV-KspPggxSIgo6v4XNU_aDaAh2t7AKac",
+        notes: "Screw-down chronograph pushers and black acrylic tachymeter bezel paired with a silvered sunburst dial and high-beat Valjoux 727."
+      },
+      {
+        id: "ap-5402",
+        maker: "Audemars Piguet",
+        model: "Royal Oak 'A-Series'",
+        ref: "Ref. 5402ST",
+        year: 1972,
+        era: "1960s–1970s",
+        collection: "Architectural & Independent",
+        complication: "Time-Only",
+        movement: "Automatic",
+        caliber: "Cal. 2121",
+        diameter: 39.0,
+        lugToLug: 48.0,
+        thickness: 7.2,
+        frequency: "19,800 vph · 40h",
+        caseMaterial: "Stainless Steel",
+        estimate: 118000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDMr2i6ndsTnC5Rj6ppuBt-w-HPzkWdSsYIn-GNfJbAjaWjrOj4Zv-510_nX_mNTBsJQRaJUfMPZzzMgoGHPLuuo-gwSjFWTopoflP6dwLGRUosw0phRyePOGnYuh2ZFD7SZkv7c8qHHnhQcHJGyIHfPsFZXR6DaCS5UK1ENYvUhCRML4EQNKfkDpsNZSJIyjis9zCuk9XTljtdiyAbSxLROutduNrJ6IeNUgBx8_1TlRzJeMNKsQ",
+        notes: "Monobloc octagonal case with exposed hexagonal white-gold bezel bolts and ultra-thin full-rotor movement."
+      },
+      {
+        id: "breguet-souscription",
+        maker: "Breguet",
+        model: "Tradition & Souscription",
+        ref: "Ref. 1998",
+        year: 1952,
+        era: "1940s–1950s",
+        collection: "Observatory Trials",
+        complication: "Time-Only",
+        movement: "Manual Winding",
+        caliber: "Cal. 505",
+        diameter: 38.0,
+        lugToLug: 45.2,
+        thickness: 9.4,
+        frequency: "18,000 vph · 50h",
+        caseMaterial: "18k Rose Gold",
+        estimate: 42500,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBBO8fpTYTPylfVVwwOHjGiyJPGIkOpegZxjS0HqqtOhX2iV6LH2OMsuL5cxJyu_dqiKKZhjtRYUsSXvMjbKM2lSyx6VIK6RwunK29GfKL_0WFRfDHCFIG2JpA9aKPUqm0GzOQUETqvk7v7XdVezRO27m25FJtnimumktTPPXrHEbKHl_BD3nigY3BMA4D9pTK5h0rJbqTpowdMHSBi1hdeftW5BkuCsKvFxPNj4s84tbp47VsE5I1Q3xiQT3hZc8QaxMqB",
+        notes: "Grand feu white enamel dial with secret signature and a single hand-flamed steel pointer indicating five-minute intervals."
+      },
+      {
+        id: "lange-1815",
+        maker: "A. Lange & Söhne",
+        model: "1815 Chronograph",
+        ref: "Ref. 414.026",
+        year: 2019,
+        era: "Contemporary Indie",
+        collection: "Mid-Century Chronographs",
+        complication: "Chronograph",
+        movement: "Manual Winding",
+        caliber: "Cal. L951.5",
+        diameter: 39.5,
+        lugToLug: 46.8,
+        thickness: 11.0,
+        frequency: "18,000 vph · 60h",
+        caseMaterial: "950 Platinum",
+        estimate: 64000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCUeswK5Kqd4ks_F3xeYJkDaL___vjSecACwu2QtkRbiAbtfBdYymIS2c6SMdOSAArTc0zhQ47qwfnzICc79BAQV1_NLGfn2sThxkKuwRt1oWkwUrW7nr1KSOnkzzYNj7peHsS6C3SgEkWfiHPbnSZOPYNIinxPdbgS9EKW9_nEm2ZJvZgA5aFhpJqPFbulsN4dJAZPrIAQO8QvRPL7Rgqic_Lye9Y2ND8WA7jF3zl5ZQ4iOnxyWWvD30w",
+        notes: "Untreated German silver three-quarter bridges, hand-engraved balance cock, and flyback column-wheel chronograph with jumping minute counter."
+      },
+      {
+        id: "journe-bleu",
+        maker: "F.P. Journe",
+        model: "Chronomètre Bleu",
+        ref: "Ref. CB-TA",
+        year: 2022,
+        era: "Contemporary Indie",
+        collection: "Architectural & Independent",
+        complication: "Chronometer",
+        movement: "Micro-Rotor",
+        caliber: "Cal. 1304",
+        diameter: 39.0,
+        lugToLug: 46.0,
+        thickness: 8.6,
+        frequency: "21,600 vph · 56h",
+        caseMaterial: "Tantalum",
+        estimate: 96000,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDrhWY7r7UptItNFU0s-wxHPSXXPfj3O3zidatzK_DGUBZVQMma-vh64Cz65FHNc86uQMYeaaP0U-jJGvfbzZeNRnCBni-PbMjdNBpVmp55RTthSLZHtARtHNUG4P6dIOsv4f3ajNA7EDagTEcog4bHLWINP8AXCtYK6Bdya8klZEKO-qowmpeU_TRpEuxfVFpVQnDN-E9YNaz3QTVRJHR48SYBPHazNuzSBNCnMzwtoZm-xv3ey1iRMWUG",
+        notes: "Dense blue-grey tantalum case housing an 18k rose gold twin-barrel movement and multi-layer chrome-blue lacquer dial."
+      }
+    ];
+
+    const state = {
+      search: "",
+      collection: null,
+      complications: new Set(),
+      movements: new Set(),
+      eras: new Set(),
+      sizes: new Set(),
+      sort: "year-asc",
+      watchbox: new Set(),
+      watchboxOnly: false,
+      activeModalId: null
+    };
+
+    function formatCurrency(val) {
+      return "$" + val.toLocaleString("en-US");
+    }
+
+    function matchesSize(diameter, sizeKey) {
+      if (sizeKey === "<=35") return diameter <= 35.5;
+      if (sizeKey === "36-38") return diameter > 35.5 && diameter <= 38.5;
+      if (sizeKey === "39+") return diameter > 38.5;
+      return true;
+    }
+
+    function getFilteredWatches() {
+      let list = WATCHES.filter((w) => {
+        if (state.watchboxOnly && !state.watchbox.has(w.id)) return false;
+        if (state.collection && w.collection !== state.collection) return false;
+        if (state.search.trim()) {
+          const q = state.search.toLowerCase();
+          const hay = `${w.maker} ${w.model} ${w.ref} ${w.caliber} ${w.complication}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        if (state.complications.size > 0 && !state.complications.has(w.complication)) return false;
+        if (state.movements.size > 0 && !state.movements.has(w.movement)) return false;
+        if (state.eras.size > 0 && !state.eras.has(w.era)) return false;
+        if (state.sizes.size > 0) {
+          let ok = false;
+          for (const s of state.sizes) {
+            if (matchesSize(w.diameter, s)) ok = true;
+          }
+          if (!ok) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (state.sort === "year-asc") return a.year - b.year;
+        if (state.sort === "year-desc") return b.year - a.year;
+        if (state.sort === "estimate-desc") return b.estimate - a.estimate;
+        if (state.sort === "size-asc") return a.diameter - b.diameter;
+        return 0;
+      });
+
+      return list;
+    }
+
+    function renderActiveChips() {
+      const container = document.getElementById("active-filter-chips");
+      container.innerHTML = "";
+      const entries = [];
+      if (state.watchboxOnly) entries.push({ group: "watchbox", value: "Saved Watchbox" });
+      if (state.collection) entries.push({ group: "collection", value: state.collection });
+      state.complications.forEach((v) => entries.push({ group: "complication", value: v }));
+      state.movements.forEach((v) => entries.push({ group: "movement", value: v }));
+      state.eras.forEach((v) => entries.push({ group: "era", value: v }));
+      state.sizes.forEach((v) => entries.push({ group: "size", value: v }));
+
+      entries.forEach(({ group, value }) => {
+        const span = document.createElement("span");
+        span.setAttribute("data-component-id", "chip-input");
+        span.setAttribute("data-component-type", "chip");
+        span.setAttribute("data-component-variant", "input");
+        span.className = "inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-xs py-0.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant";
+        span.innerHTML = `
+          <span class="font-label text-label-md" data-design-text-token="label-md">${value}</span>
+          <button type="button" aria-label="Remove ${value}" class="inline-flex items-center justify-center w-5 h-5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-highest hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+          </button>
+        `;
+        span.querySelector("button").addEventListener("click", () => {
+          if (group === "watchbox") state.watchboxOnly = false;
+          if (group === "collection") state.collection = null;
+          if (group === "complication") state.complications.delete(value);
+          if (group === "movement") state.movements.delete(value);
+          if (group === "era") state.eras.delete(value);
+          if (group === "size") state.sizes.delete(value);
+          syncControlsFromState();
+          render();
+        });
+        container.appendChild(span);
+      });
+    }
+
+    function syncControlsFromState() {
+      document.querySelectorAll(".filter-chip").forEach((btn) => {
+        const g = btn.dataset.filterGroup;
+        const v = btn.dataset.filterValue;
+        const set = g === "complication" ? state.complications : g === "era" ? state.eras : state.sizes;
+        const active = set.has(v);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+        if (active) {
+          btn.classList.remove("bg-light-surface-container-lowest", "text-light-on-surface", "border-light-outline-variant");
+          btn.classList.add("bg-light-primary", "text-light-on-primary", "border-light-primary");
+        } else {
+          btn.classList.add("bg-light-surface-container-lowest", "text-light-on-surface", "border-light-outline-variant");
+          btn.classList.remove("bg-light-primary", "text-light-on-primary", "border-light-primary");
+        }
+      });
+
+      document.querySelectorAll(".filter-checkbox").forEach((cb) => {
+        cb.checked = state.movements.has(cb.dataset.filterValue);
+      });
+    }
+
+    function render() {
+      const list = getFilteredWatches();
+      const grid = document.getElementById("watch-grid");
+      const empty = document.getElementById("empty-state");
+      const countLabel = document.getElementById("results-count-label");
+      const watchboxBadge = document.getElementById("watchbox-count-badge");
+
+      countLabel.textContent = `${list.length} Reference${list.length === 1 ? "" : "s"}`;
+      watchboxBadge.textContent = String(state.watchbox.size);
+      renderActiveChips();
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+
+      grid.innerHTML = list.map((w) => {
+        const saved = state.watchbox.has(w.id);
+        return `
+          <!-- COMPONENT: card-elevated -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden hover:border-light-primary transition-colors duration-surface-enter ease-surface-enter"
+          >
+            <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+              <img
+                src="${w.image}"
+                alt="${w.maker} ${w.model} ${w.ref}"
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter"
+              />
+              <button
+                type="button"
+                data-bookmark-id="${w.id}"
+                data-component-id="button-icon"
+                data-component-type="button"
+                data-component-variant="icon"
+                aria-label="${saved ? "Remove from watchbox" : "Save to watchbox"}"
+                class="bookmark-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change"
+              >
+                <span class="material-symbols-outlined text-[18px] ${saved ? "text-light-primary" : ""}" style="${saved ? "font-variation-settings: 'FILL' 1;" : ""}" aria-hidden="true">${saved ? "bookmark" : "bookmark_border"}</span>
+              </button>
+              <!-- Hover Caliber Reveal Bar -->
+              <div class="absolute inset-x-0 bottom-0 bg-light-surface-container-lowest/95 border-t border-light-outline-variant px-gutter-md py-gutter-xs flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-surface-enter">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">${w.caseMaterial}</span>
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">L2L ${w.lugToLug.toFixed(1)} mm</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <p class="font-label text-label-md text-light-primary uppercase" data-design-text-token="label-md">${w.maker}</p>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">${w.model}</h3>
+                </div>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-md">${w.ref}</span>
+              </header>
+
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="font-label text-label-md px-gutter-sm py-0.5 rounded-xs bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant" data-design-text-token="label-md">${w.complication}</span>
+                <span class="font-mono text-mono-md px-gutter-sm py-0.5 rounded-xs bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant tabular-nums" data-design-text-token="mono-md">${w.year}</span>
+              </div>
+
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">${w.caliber} · ${w.diameter.toFixed(1)} mm</span>
+                <button
+                  type="button"
+                  data-inspect-id="${w.id}"
+                  class="inspect-btn font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm"
+                  data-design-text-token="label-lg"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".bookmark-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const id = btn.dataset.bookmarkId;
+          if (state.watchbox.has(id)) state.watchbox.delete(id);
+          else state.watchbox.add(id);
+          render();
+        });
+      });
+
+      grid.querySelectorAll(".inspect-btn").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.inspectId));
+      });
+    }
+
+    function openModal(id) {
+      const w = WATCHES.find((item) => item.id === id);
+      if (!w) return;
+      state.activeModalId = id;
+      document.getElementById("modal-ref-badge").textContent = `${w.ref} · ${w.year}`;
+      document.getElementById("modal-image").src = w.image;
+      document.getElementById("modal-image").alt = `${w.maker} ${w.model}`;
+      document.getElementById("modal-maker").textContent = w.maker;
+      document.getElementById("modal-watch-title").textContent = w.model;
+      document.getElementById("modal-summary").textContent = w.notes;
+      document.getElementById("modal-caliber").textContent = `${w.caliber} (${w.movement})`;
+      document.getElementById("modal-dimensions").textContent = `${w.diameter.toFixed(1)} × ${w.lugToLug.toFixed(1)} × ${w.thickness.toFixed(1)} mm`;
+      document.getElementById("modal-frequency").textContent = w.frequency;
+      document.getElementById("modal-estimate").textContent = formatCurrency(w.estimate);
+
+      const saved = state.watchbox.has(id);
+      document.getElementById("modal-bookmark-label").textContent = saved ? "Saved in Watchbox" : "Save to Watchbox";
+      document.getElementById("inspect-modal").hidden = false;
+    }
+
+    function closeModal() {
+      document.getElementById("inspect-modal").hidden = true;
+      state.activeModalId = null;
+    }
+
+    document.getElementById("close-modal-btn").addEventListener("click", closeModal);
+    document.getElementById("inspect-modal").addEventListener("click", (e) => {
+      if (e.target.id === "inspect-modal") closeModal();
+    });
+    document.getElementById("modal-bookmark-btn").addEventListener("click", () => {
+      if (!state.activeModalId) return;
+      if (state.watchbox.has(state.activeModalId)) state.watchbox.delete(state.activeModalId);
+      else state.watchbox.add(state.activeModalId);
+      openModal(state.activeModalId);
+      render();
+    });
+
+    document.querySelectorAll(".filter-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const g = btn.dataset.filterGroup;
+        const v = btn.dataset.filterValue;
+        const set = g === "complication" ? state.complications : g === "era" ? state.eras : state.sizes;
+        if (set.has(v)) set.delete(v);
+        else set.add(v);
+        syncControlsFromState();
+        render();
+      });
+    });
+
+    document.querySelectorAll(".filter-checkbox").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const v = cb.dataset.filterValue;
+        if (cb.checked) state.movements.add(v);
+        else state.movements.delete(v);
+        render();
+      });
+    });
+
+    document.querySelectorAll(".collection-trigger").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.collection = btn.dataset.collectionTrigger;
+        document.getElementById("catalogue-section").scrollIntoView({ behavior: "smooth" });
+        render();
+      });
+    });
+
+    document.getElementById("search-input-01").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      render();
+    });
+
+    document.getElementById("catalogue-search-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("catalogue-section").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("sort-select").addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      render();
+    });
+
+    document.getElementById("nav-watchbox-btn").addEventListener("click", () => {
+      state.watchboxOnly = !state.watchboxOnly;
+      document.getElementById("catalogue-section").scrollIntoView({ behavior: "smooth" });
+      render();
+    });
+
+    function clearAll() {
+      state.search = "";
+      state.collection = null;
+      state.complications.clear();
+      state.movements.clear();
+      state.eras.clear();
+      state.sizes.clear();
+      state.watchboxOnly = false;
+      document.getElementById("search-input-01").value = "";
+      syncControlsFromState();
+      render();
+    }
+
+    document.getElementById("clear-all-filters-btn").addEventListener("click", clearAll);
+    document.getElementById("empty-reset-btn").addEventListener("click", clearAll);
+
+    render();
+  </script>
+
+
+</body></html>
