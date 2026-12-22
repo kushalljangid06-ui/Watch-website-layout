@@ -70,15 +70,12 @@ export interface Curator {
 }
 
 export const HERO_OBSERVATORY_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCURQDniis5KCfwHonuoAeyuk-N3wE3c-k-Awa5-p8gEIiLMb4Z3hWYxkinaBABOCQb0a_9FTp2PDZEgZj-rrOcOOzoTcd6DCuf8y1jamhjtl-m9qZet30tVeYQMteaMzrNHrk_GtpRa7ScUn8n2dzctLtCsGdZXMD_BJYdV2tREz1tdg3Tz9qPpg7pz4W1PTsFfh9gKWwcTlOWkM5y8Soad5eGKd9K2G4LWa_5rxIVR91LxSYaz6oXQBdpoNyEg8v35Q';
+  '/src/assets/images/hero_observatory_dossier_1797918019392.jpg';
 
 export const HERITAGE_IMAGES = {
-  workbench:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDc1iXRK4XmLSv_wgWzyX35VTFr7vqTlxZZq4Pcd7H-pZOG6RybGjGSx-Q8dhmCXsF4Si9S84p527CTxjp4tK-oGnyyKw4pn74CMcaVt3sBNyeV1ezCXp3FF2ASmOSpanH5vyoe6oWkbcYoOlpLtcOaQ-SEFZU9zkwLopy-Gy2lULymgSx9MB_9sN2Xwzxm2Ug-m4Jw4zlFtXNQBkPc2Pod39xC787MrxTTJreLSGXF6eYhoEN8KSPb2E4o-vUUJFL6_8x3',
-  ledger:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBFEKveWz7_Aj7NuCNjEKvQHTlocKbu5upTn2XjxXRK0lNWbVJbjmBiOZ-WQzMDd1EfsVEcJiVMufLAkOClDaVBUexiqU-Zp2nR7qKaObguRerN9PPdvVJcEHcSKkOxzm9arJQRIxdabFwFstMdzJ9czljHJbGBUzs-9x0t6UgYZ2TGASzve8uenAsKeFlU2YEHPNx7yOppFWajiJEYV9Ej8qsD9aw7ABfyFZdS6t1zzG4nqeSlaf6xNZeydDsIJSs',
-  loupe:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDzklrnZgU2UXzJr7ky0OaRC-C-87hmMd2Guj5-LWErVKb3VjttUsl_b3Rhl5PNdLTU0IrmZGxoYKjTEKi-h1DYQwrhzFwrK8vwqR7O4lLg-GloHjEyW8C5QlEsN4awQ4Tnst3ZBEBsWczy5WSpef4wzPqjdAyCc-_Ns9llo4-Rt7sJiVr5kgi5NV3_-vnvuWLfdnm0fFOyLEAy6iyqtE4Sag1d1ayZxZb-IEWYuSXgQBTl4HXWQ-eUuzTXCtjaRfWA9Ss',
+  workbench: 'plate:heritage-workbench',
+  ledger: 'plate:heritage-ledger',
+  loupe: 'plate:heritage-loupe',
 };
 
 export const WATCHES: WatchReference[] = [
@@ -107,8 +104,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Geneva Stripes & Anglage',
     caseMaterial: '18k Rose Gold',
     estimate: 1450000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDnwvHq_mLPMGK5yJs9amsvHscJzTrCD6uQgJ6B4xeOr4VcHqpzCuREBmWbe7ecy5c5h-jwYFugBZEpcelF2bNmBgLIaD1PjwXsCAfwQZUElj0aSegMw8TZRh96NuZSKiOZ-BKgeHYjLd9Ow6rSzck8vDE_KdQNlPHqu5qOsBZgHm8ndVsYXSFI-9V23UMSkebxDyHB0CAdhqXqdARPYxBzJp6TJyti_crITOns9-8J41jhMOcodKsUdYU',
+    image: '/src/assets/images/watch_patek_1518_1797918021864.jpg',
     notes:
       "The world's first serially produced perpetual calendar chronograph, pairing a Valjoux-derived column-wheel architecture with day-date apertures and moonphase.",
     caliberNotes:
@@ -139,8 +135,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Côtes de Genève',
     caseMaterial: '18k Yellow Gold',
     estimate: 185000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDTAurgEU0jK37Iej3Qb_CWgFLtlpupqlPZC4eRTsmIEBgeZTxxbOX6Y5LXQdKdvoj3i_qkKcmQO1GV6yyoQhbQqw-Y__RqfAF0FotdMdsc02YrcsFkHW0r1VoU8a5aM1_aGLZ674HeQz6sxOjngyIeGtInGmk_0GiV9sudteJ6SjuDfcHBjeA4qWbUA6QVEHDG7fq-fP6tqmAF06JkJ_ThywMd1TgT2HMLYSDS-OleEGDk03lT7w',
+    image: '/src/assets/images/watch_vc_6087_1797918020345.jpg',
     notes:
       'One of only 36 examples produced with sculpted teardrop lugs and an antimagnetic soft-iron inner cap.',
     caliberNotes:
@@ -171,8 +166,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Circular Graining',
     caseMaterial: 'Stainless Steel',
     estimate: 6800,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBhwfWsnBD3wZTSDXEP3bGW85uH9k38ZMI-_VG0igZsuNCMtVWu0qBGgV6wPHSM4g6JCkZ7pTWh9VW49zZIuf8sKgrffM5BM1O1yY6Soa5JbFzmcjzhN5I7CjYCEgkieeS1metFG8gpxHHH0f4_5qR7t022L8HZOTkUTtA5tKKMcCOsMnO6yYAMT9IvLipPspsfxQ28dTrqyi43UfAiWAXSliy53SPn1o53F2a6sU7j515o6aZ6ERykMT_hnQ',
+    image: '/src/assets/images/watch_ug_polerouter_1797918021144.jpg',
     notes:
       "Designed by a young Gérald Genta for SAS transpolar flights, powered by Universal Genève's patented micro-rotor automatic caliber.",
     caliberNotes:
@@ -203,8 +197,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Copper-Gilt Plated',
     caseMaterial: '18k Yellow Gold',
     estimate: 9400,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBWVsHd23ZxNMlYWGM4Ei3N-lxrDtrx_r5-prRYXixlhWX4eoS-RyjnhEOE5T1Kl_u1PDK6JwvdXJfI2Xm7M5x-Z0aDDdhYUUpvwLmIrMOkQUPKMCoxJ9u_4QMsoiUAVZ3bDpZDR9wvA9qq7JUEMoOOelgpG7TnRdqOfo46bEoARlDb41KYHDhOwiSy-U0ZzdET3TyQFm7yRmXRdwKMjKMznMf4qmR6mWEbd8fj4Xas37zrulyHMgfDI-_K9CK9eCEG0to',
+    image: '/src/assets/images/watch_omega_constellation_1797918022763.jpg',
     notes:
       'Dog-leg lug geometry framing a twelve-sided champagne pie-pan dial with onyx-inlaid indices and Observatory medallion caseback.',
     caliberNotes:
@@ -235,8 +228,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Industrial Brushed',
     caseMaterial: 'Stainless Steel',
     estimate: 92000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrB6sJaS29Kf0gEVTfva2ApG7yovpR5-m9U35Oa4N1bavzlhSgRp1ldH-JGL8VPklXG8nanWywPBjlT3pUUgoKFMaxDj47v-63NCkDBm7KbQA1d64PPRQfb1NCsJR4B3Z8PivfOISPcim7WEKITJhh9C7z6MBA5DOx5b9b6Ll4hMAy5zmt5kRx5-kxzWYYzTD2HZmOmZ93Z76WgXzhR2A9zubyrV-KspPggxSIgo6v4XNU_aDaAh2t7AKac',
+    image: '/src/assets/images/watch_rolex_6263_1797918023929.jpg',
     notes:
       'Screw-down chronograph pushers and black acrylic tachymeter bezel paired with a silvered sunburst dial and high-beat Valjoux 727.',
     caliberNotes:
@@ -267,8 +259,7 @@ export const WATCHES: WatchReference[] = [
     finish: '21k Gold Rotor Rim',
     caseMaterial: 'Stainless Steel',
     estimate: 118000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDMr2i6ndsTnC5Rj6ppuBt-w-HPzkWdSsYIn-GNfJbAjaWjrOj4Zv-510_nX_mNTBsJQRaJUfMPZzzMgoGHPLuuo-gwSjFWTopoflP6dwLGRUosw0phRyePOGnYuh2ZFD7SZkv7c8qHHnhQcHJGyIHfPsFZXR6DaCS5UK1ENYvUhCRML4EQNKfkDpsNZSJIyjis9zCuk9XTljtdiyAbSxLROutduNrJ6IeNUgBx8_1TlRzJeMNKsQ',
+    image: 'plate:ap-5402',
     notes:
       'Monobloc octagonal case with exposed hexagonal white-gold bezel bolts and ultra-thin full-rotor movement.',
     caliberNotes:
@@ -299,8 +290,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Frosted Gilt Brass',
     caseMaterial: '18k Rose Gold',
     estimate: 42500,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBBO8fpTYTPylfVVwwOHjGiyJPGIkOpegZxjS0HqqtOhX2iV6LH2OMsuL5cxJyu_dqiKKZhjtRYUsSXvMjbKM2lSyx6VIK6RwunK29GfKL_0WFRfDHCFIG2JpA9aKPUqm0GzOQUETqvk7v7XdVezRO27m25FJtnimumktTPPXrHEbKHl_BD3nigY3BMA4D9pTK5h0rJbqTpowdMHSBi1hdeftW5BkuCsKvFxPNj4s84tbp47VsE5I1Q3xiQT3hZc8QaxMqB',
+    image: 'plate:breguet-souscription',
     notes:
       'Grand feu white enamel dial with secret signature and a single hand-flamed steel pointer indicating five-minute intervals.',
     caliberNotes:
@@ -331,8 +321,7 @@ export const WATCHES: WatchReference[] = [
     finish: 'Untreated German Silver',
     caseMaterial: '950 Platinum',
     estimate: 64000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCUeswK5Kqd4ks_F3xeYJkDaL___vjSecACwu2QtkRbiAbtfBdYymIS2c6SMdOSAArTc0zhQ47qwfnzICc79BAQV1_NLGfn2sThxkKuwRt1oWkwUrW7nr1KSOnkzzYNj7peHsS6C3SgEkWfiHPbnSZOPYNIinxPdbgS9EKW9_nEm2ZJvZgA5aFhpJqPFbulsN4dJAZPrIAQO8QvRPL7Rgqic_Lye9Y2ND8WA7jF3zl5ZQ4iOnxyWWvD30w',
+    image: 'plate:lange-1815',
     notes:
       'Untreated German silver three-quarter bridges, hand-engraved balance cock, and flyback column-wheel chronograph with jumping minute counter.',
     caliberNotes:
@@ -363,8 +352,7 @@ export const WATCHES: WatchReference[] = [
     finish: '18k Rose Gold Bridges',
     caseMaterial: 'Tantalum',
     estimate: 96000,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDrhWY7r7UptItNFU0s-wxHPSXXPfj3O3zidatzK_DGUBZVQMma-vh64Cz65FHNc86uQMYeaaP0U-jJGvfbzZeNRnCBni-PbMjdNBpVmp55RTthSLZHtARtHNUG4P6dIOsv4f3ajNA7EDagTEcog4bHLWINP8AXCtYK6Bdya8klZEKO-qowmpeU_TRpEuxfVFpVQnDN-E9YNaz3QTVRJHR48SYBPHazNuzSBNCnMzwtoZm-xv3ey1iRMWUG',
+    image: 'plate:journe-bleu',
     notes:
       'Dense blue-grey tantalum case housing an 18k rose gold twin-barrel movement and multi-layer chrome-blue lacquer dial.',
     caliberNotes:
@@ -465,25 +453,22 @@ export const CURATORS: Curator[] = [
     name: 'Henri Delacroix',
     meta: 'Geneva · Est. 1984',
     role: 'Founder & Chief Horologist. Former department head specializing in mid-century perpetual calendars.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCddsyXgN_2QzJyvHgGA2sGi321m2LDrwOUFRkyQxVcZwmfnB0BNjbDjHnOFHKDU_0c6fsA_WFY682GpCsNm1xTwgW-J3mmFRaoXTBgDtvsCCYEuLTV8X1yXZY92-LkvIJKuHan6Rn39PvRs_6EaR44jGNY2ywXyfC_7TgSnUXoOi9RDfZdyQdfUD-2Z6hBdPs4RcKS1dSfofCKs2pTW3Xx-P_OE1uPLEgjGhuclGn9qGFzYyMBxw',
-    alt: 'Portrait of Henri Delacroix, Founder and Chief Horologist',
+    image: 'plate:curator-henri',
+    alt: 'Portrait medallion of Henri Delacroix, Founder and Chief Horologist',
   },
   {
     name: 'Clara Vaucher',
     meta: 'Zurich · Provenance',
     role: 'Director of Provenance & Auction Records. Oversees manufacture extract verification and sale lineage.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCZ31XIDpn0QBO7McKtw3Pc7CWCGX4nXNPe-QTmO2CTJSLtNHtUb4hJcKJDpT9sxp3gs0bHUVxMfDzqfjWVoY1bQKLwi_mfgTGM9KJQm65YGfzOlYdDgvDmUUPeaADSiocsePm1YOYTo-Qqm3Pjhfu9gBfhA3dSVciejeZ90X9OSzJ59pBdRdHX1S_2biiNF9LlwtUtOeYYSvKo8sHS4EE85ABnTqFg7PLaBEJyj5ctSFjJyus3IQ',
-    alt: 'Portrait of Clara Vaucher, Director of Provenance',
+    image: 'plate:curator-clara',
+    alt: 'Portrait medallion of Clara Vaucher, Director of Provenance',
   },
   {
     name: 'Matteo Bellini',
     meta: 'Neuchâtel · Calibers',
     role: 'Lead Movement Archivist. Documents observatory chronometers, escapement geometry, and independent makers.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAkfEkoreCExNkIaBejotWvzSvvjQy994ViNruAsaloypr73WJRKKSHMWnZsL6HYJkT9IuWFzmH3aoMEDdgml54WJi-r_ghJ7ZnWNLfcOUEBwBKeXIqQFxXp0dGlYhlJeKeMdFWcRC0mqGVrO8i27t-lJSN0pJdMUympT3OLINweDMsM5v0LbvVepa1N20Zwod_rA6k0T01rpVFxfV_voMs3y0OyV7SZL2NqRWXYuy1W0tl1bqumE8',
-    alt: 'Portrait of Matteo Bellini, Lead Movement Archivist',
+    image: 'plate:curator-matteo',
+    alt: 'Portrait medallion of Matteo Bellini, Lead Movement Archivist',
   },
 ];
 
@@ -547,8 +532,7 @@ export const DOSSIERS: DossierArticle[] = [
     authorRole: 'Founder & Chief Horologist, Geneva',
     publishedDate: '2026-11-04',
     readTime: '5 min read',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDnwvHq_mLPMGK5yJs9amsvHscJzTrCD6uQgJ6B4xeOr4VcHqpzCuREBmWbe7ecy5c5h-jwYFugBZEpcelF2bNmBgLIaD1PjwXsCAfwQZUElj0aSegMw8TZRh96NuZSKiOZ-BKgeHYjLd9Ow6rSzck8vDE_KdQNlPHqu5qOsBZgHm8ndVsYXSFI-9V23UMSkebxDyHB0CAdhqXqdARPYxBzJp6TJyti_crITOns9-8J41jhMOcodKsUdYU',
+    image: '/src/assets/images/watch_patek_1518_1797918021864.jpg',
     imageAlt:
       'Vintage Patek Philippe Ref. 1518 perpetual calendar chronograph in rose gold with column-wheel movement heritage',
     variant: 'broadsheet-essay',
@@ -576,8 +560,7 @@ export const DOSSIERS: DossierArticle[] = [
     authorRole: 'Director of Provenance, Zurich',
     publishedDate: '2026-12-01',
     readTime: '7 min read',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDMr2i6ndsTnC5Rj6ppuBt-w-HPzkWdSsYIn-GNfJbAjaWjrOj4Zv-510_nX_mNTBsJQRaJUfMPZzzMgoGHPLuuo-gwSjFWTopoflP6dwLGRUosw0phRyePOGnYuh2ZFD7SZkv7c8qHHnhQcHJGyIHfPsFZXR6DaCS5UK1ENYvUhCRML4EQNKfkDpsNZSJIyjis9zCuk9XTljtdiyAbSxLROutduNrJ6IeNUgBx8_1TlRzJeMNKsQ',
+    image: 'plate:ap-5402',
     imageAlt:
       'Audemars Piguet Royal Oak A-Series Ref. 5402ST stainless steel octagonal integrated sports watch',
     variant: 'gallery-split',
@@ -603,4 +586,11 @@ export function matchesSizeBucket(diameter: number, bucket: SizeBucket): boolean
   if (bucket === '<=35') return diameter <= 35.5;
   if (bucket === '36-38') return diameter > 35.5 && diameter <= 38.5;
   return diameter > 38.5;
+}
+
+export function resolvePublicImageUrl(src: string): string {
+  if (!src || src.startsWith('plate:')) {
+    return HERO_OBSERVATORY_IMAGE;
+  }
+  return src;
 }

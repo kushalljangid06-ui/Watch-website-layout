@@ -9,6 +9,7 @@ import {
 import {
   DOSSIERS,
   WATCHES,
+  resolvePublicImageUrl,
   type CollectionName,
   type DossierArticle,
   type WatchReference,
@@ -52,7 +53,7 @@ export function DossierPage({
       '@type': 'Article',
       headline: dossier.title,
       description: dossier.excerpt,
-      image: dossier.image,
+      image: resolvePublicImageUrl(dossier.image),
       datePublished: dossier.publishedDate,
       url: articleUrl,
       author: {

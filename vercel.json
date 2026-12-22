@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/((?!assets/|robots\\.txt$|sitemap\\.xml$|manifest\\.webmanifest$).*)", "destination": "/index.html" }
+    { "source": "/((?!assets/|src/assets/|robots\\.txt$|sitemap\\.xml$|manifest\\.webmanifest$).*)", "destination": "/index.html" }
   ]
 }

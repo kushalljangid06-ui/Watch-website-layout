@@ -11,6 +11,7 @@ import {
 import {
   WATCHES,
   formatCurrency,
+  resolvePublicImageUrl,
   type WatchReference,
 } from '../data/archive';
 import { ArchivalImage } from './ArchivalImage';
@@ -54,7 +55,7 @@ export function WatchPage({
       '@type': 'Product',
       name: `${watch.maker} ${watch.model} (${watch.ref})`,
       description: watch.notes,
-      image: watch.image,
+      image: resolvePublicImageUrl(watch.image),
       sku: watch.ref,
       brand: {
         '@type': 'Brand',

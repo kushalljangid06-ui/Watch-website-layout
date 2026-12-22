@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowRight, Check, ExternalLink, Share2, X } from 'lucide-react';
 import {
   WATCHES,
+  resolvePublicImageUrl,
   type CollectionName,
   type DossierArticle,
   type WatchReference,
@@ -53,7 +54,7 @@ export function DossierModal({
       '@type': 'Article',
       headline: dossier.title,
       description: dossier.excerpt,
-      image: dossier.image,
+      image: resolvePublicImageUrl(dossier.image),
       datePublished: dossier.publishedDate,
       url: articleUrl,
       author: {

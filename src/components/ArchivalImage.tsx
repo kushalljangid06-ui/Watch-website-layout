@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Watch } from 'lucide-react';
+import { HorologicalPlate } from './HorologicalPlate';
 
 interface ArchivalImageProps {
   src: string;
@@ -19,6 +20,11 @@ export function ArchivalImage({
   variant = 'watch',
 }: ArchivalImageProps) {
   const [failed, setFailed] = useState(false);
+
+  if (src.startsWith('plate:')) {
+    const plateId = src.slice('plate:'.length);
+    return <HorologicalPlate plateId={plateId} alt={alt} className={className} />;
+  }
 
   if (failed || !src) {
     return (

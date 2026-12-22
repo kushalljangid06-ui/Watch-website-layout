@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Bookmark, Check, ExternalLink, Scale, Share2, X } from 'lucide-react';
-import { formatCurrency, type WatchReference } from '../data/archive';
+import {
+  formatCurrency,
+  resolvePublicImageUrl,
+  type WatchReference,
+} from '../data/archive';
 import { ArchivalImage } from './ArchivalImage';
 
 interface InspectDrawerProps {
@@ -50,7 +54,7 @@ export function InspectDrawer({
       '@type': 'Product',
       name: `${watch.maker} ${watch.model} (${watch.ref})`,
       description: watch.notes,
-      image: watch.image,
+      image: resolvePublicImageUrl(watch.image),
       sku: watch.ref,
       brand: { '@type': 'Brand', name: watch.maker },
       url: watchUrl,

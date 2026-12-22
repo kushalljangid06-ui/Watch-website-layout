@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import {
   DOSSIERS,
   WATCHES,
+  resolvePublicImageUrl,
   type CollectionName,
   type Complication,
   type DossierArticle,
@@ -282,7 +283,7 @@ export default function App() {
           title: `${activeBlog.title} – Caliber Archive`,
           description: activeBlog.excerpt,
           ogType: 'article',
-          ogImage: activeBlog.image,
+          ogImage: resolvePublicImageUrl(activeBlog.image),
           canonicalPath: `/blog/${activeBlog.slug}`,
         }
       : activeWatch
@@ -290,13 +291,13 @@ export default function App() {
             title: `${activeWatch.maker} ${activeWatch.model} (${activeWatch.ref}) – Caliber Archive`,
             description: `${activeWatch.maker} ${activeWatch.model} ${activeWatch.ref} (${activeWatch.year}), ${activeWatch.caliber}. ${activeWatch.notes}`,
             ogType: 'product',
-            ogImage: activeWatch.image,
+            ogImage: resolvePublicImageUrl(activeWatch.image),
             canonicalPath: `/watch/${activeWatch.id}`,
           }
         : {
             ...PAGE_SEO[activePage],
             ogType: 'website',
-            ogImage: DOSSIERS[0].image,
+            ogImage: resolvePublicImageUrl(DOSSIERS[0].image),
             canonicalPath: getPagePath(activePage),
           };
 
